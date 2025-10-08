@@ -1,0 +1,8 @@
+id,sname,connectAnim,lateplay,checktarget,unuseTip,spendPhy
+int,string,string,float,int,string,int
+id,name,动画名,动画延时,可使用标签1田2地加田3河流,不可使用提示,消耗精力
+1,铲子,shovel,0.5,2,要对土地使用！,1
+2,水壶,water,0.5,1,要对耕地使用！,1
+3,土地种子,usesth,0.5,1,要对耕地使用！,1
+4,鱼竿,chudi,2,3,离河边太远了！,1
+5,蘑菇种子,usesth,0.5,0,,

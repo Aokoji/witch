@@ -1,0 +1,177 @@
+﻿using System.Collections;
+using System.Collections.Generic;
+using UnityEngine;
+using System;
+using UnityEditor.Rendering;
+
+public class AnimationTool
+{
+    /// <summary>
+    /// 外部调用 播放组件动画
+    /// </summary>
+    /// <param name="obj">组件gameobj</param>
+    /// <param name="aniName">动画名</param>
+    /// <param name="loop">循环</param>
+    /// <param name="callBack">回调</param>
+    public static void playAnimator(GameObject obj, string aniName, bool loop, Action callBack)
+    {
+        Animator anim = obj.GetComponent<Animator>();
+        float time = getAnimTime(anim, aniName);
+        if (time == 0)
+        {
+            Debug.LogError("animation  time  is  null  !");
+            return;
+        }
+        obj.SetActive(false);
+        obj.SetActive(true);
+        anim.Play(aniName, 0, 0f);
+        void action()
+        {
+            AnimatorStateInfo info = anim.GetCurrentAnimatorStateInfo(0);
+            //if (obj.tag == "Player") Debug.Log(aniName+ info.normalizedTime);     //动画错误监测
+            if (obj.activeSelf  &&  info.IsName(aniName) && info.normalizedTime >= 0.8f)
+            {
+                if (!loop) anim.StopPlayback();
+                callBack();
+            }
+        }
+        RunSingel.Instance.laterDo(time, action);
+    }
+    public static void playAnimator2(GameObject obj, string aniname, Action callback = null, float speed = 1)
+    {
+        Animator anim = obj.GetComponent<Animator>();
+        anim.speed = speed;
+        obj.SetActive(false);
+        obj.SetActive(true);
+        if (anim == null)
+        {
+            Debug.LogError("animation component is null,will play animName =" + aniname);
+            return;
+        }
+        var script = obj.GetComponent<AnimatorEvent>();
+        if (null != script)
+        {
+            if (callback != null)
+            {
+                script.isdoevent = true;
+                script.CallBack = callback;
+            }
+            else
+            {
+                script.isdoevent = false;
+                script.CallBack = null;
+            }
+        }
+        else
+        {
+            if (callback != null)
+                Debug.LogError("animation customEvent is null ,check prefab  =" + obj.name);
+        }
+        anim.Play(aniname,0,0);
+        anim.Update(0f);
+    }
+    //animator基础上带三个额外action
+    public static void playAnimator3(GameObject obj, string aniname, Action callback = null,Action extra1=null,Action extra2=null,Action extra3=null)
+    {
+        Animator anim = obj.GetComponent<Animator>();
+        obj.SetActive(false);
+        obj.SetActive(true);
+        if (anim == null)
+        {
+            Debug.LogError("animation component is null,will play animName =" + aniname);
+            return;
+        }
+        var script = obj.GetComponent<AnimatorEvent>();
+        if (null != script)
+        {
+            if (callback != null)
+            {
+                script.isdoevent = true;
+                script.CallBack = callback;
+            }
+            else
+            {
+                script.isdoevent = false;
+                script.CallBack = null;
+            }
+            if (extra1 != null)
+                script.extraAction1 = extra1;
+            if (extra2 != null)
+                script.extraAction2 = extra2;
+            if (extra3 != null)
+                script.extraAction3 = extra3;
+        }
+        else
+        {
+            if (callback != null)
+                Debug.LogError("animation customEvent is null ,check prefab  =" + obj.name);
+        }
+        anim.Play(aniname, 0, 0);
+        anim.Update(0f);
+    }
+    public static void playAnimator(GameObject obj, string aniName, bool loop=false)
+    {
+        Animator anim = obj.GetComponent<Animator>();
+        float time = getAnimTime(anim, aniName);
+        if (time == 0)
+        {
+            Debug.LogError("animation  time  is  null  !");
+            return;
+        }
+        obj.SetActive(false);
+        obj.SetActive(true);
+        anim.Play(aniName, 0, 0f);
+    }
+    //++++动画需要单独测试  测试上一个结束重复播放和播下一个是否流畅
+
+    //工具  获取动画时长
+    private static float getAnimTime(Animator anim, string aniName)
+    {
+        if (null == anim)
+        {
+            Debug.LogError("animation  is  null  !");
+            return 0;
+        }
+        var clips = anim.runtimeAnimatorController.animationClips;
+        if (null == clips || clips.Length <= 0)
+        {
+            Debug.LogError("animation  clips  is  wrong  !");
+            return 0;
+        }
+        AnimationClip clip;
+        for (int i = 0, len = clips.Length; i < len; ++i)
+        {
+            clip = clips[i];
+            if (null != clip && clip.name == aniName)
+                return clip.length;
+        }
+        return 0;
+    }
+
+    public static void playAnimation(GameObject obj, string aniname, bool isloop = false, Action callback = null, float speed = 1)
+    {
+        Animation anim = obj.GetComponent<Animation>();
+        obj.SetActive(false);
+        obj.SetActive(true);
+        if (anim == null)
+        {
+            Debug.LogError("animation component is null,will play animName =" + aniname);
+            return;
+        }
+        var script = obj.GetComponent<AnimCallBack>();
+        if (null == script)
+            script = obj.AddComponent<AnimCallBack>();
+        script.Callback = () => { anim.clip = null; callback?.Invoke(); };
+        AnimationClip clip = anim.GetClip(aniname);
+        AnimationEvent evt = new AnimationEvent();
+        evt.functionName = "Mycallback";
+        evt.time = clip.length;
+        clip.events = null;
+        clip.AddEvent(evt);
+        anim.clip = clip;
+        anim.clip.SampleAnimation(obj, 0f);
+        anim[aniname].speed = speed;
+        anim.Play();
+    }
+
+}

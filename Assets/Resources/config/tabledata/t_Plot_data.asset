@@ -1,0 +1,2849 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8ce252a3b64db6942954e148e3760cdc, type: 3}
+  m_Name: t_Plot_data
+  m_EditorClassIdentifier: 
+  asset:
+  - id: 1
+    context: 
+    remart: 
+    pointto: 2
+    showact: 1
+    actSmall: 
+    direct: 0
+    isclear: 0
+    isanim: 1
+    actanim: 
+    startX: 5
+    startY: 0
+    endX: 5
+    endY: 6
+    actspeed: 1
+    runother: 0
+    runlater: 0
+    iscam: 0
+    camMoveX: 0
+    camMoveY: 0
+    switchType: 0
+    switchYes: 0
+    switchNo: 0
+    chooseTagYes: 
+    chooseTagNo: 
+    mapchange: 0
+  - id: 2
+    context: 
+    remart: 
+    pointto: 3
+    showact: 1
+    actSmall: 
+    direct: 0
+    isclear: 0
+    isanim: 1
+    actanim: chudi1
+    startX: 0
+    startY: 0
+    endX: 0
+    endY: 0
+    actspeed: 1
+    runother: 0
+    runlater: 0
+    iscam: 0
+    camMoveX: 0
+    camMoveY: 0
+    switchType: 0
+    switchYes: 0
+    switchNo: 0
+    chooseTagYes: 
+    chooseTagNo: 
+    mapchange: 0
+  - id: 3
+    context: "\u4F60\u7684\u80CC\u5305\u6EE1\u4E86\uFF0C\u5F85\u4F1A\u518D\u6765\u9886\u53D6\u5956\u52B1\u5427\u3002"
+    remart: 
+    pointto: -1
+    showact: 0
+    actSmall: 
+    direct: 0
+    isclear: 1
+    isanim: 0
+    actanim: 
+    startX: 0
+    startY: 0
+    endX: 0
+    endY: 0
+    actspeed: 0
+    runother: 0
+    runlater: 0
+    iscam: 0
+    camMoveX: 0
+    camMoveY: 0
+    switchType: 0
+    switchYes: 0
+    switchNo: 0
+    chooseTagYes: 
+    chooseTagNo: 
+    mapchange: 0
+  - id: 4
+    context: "\u6D4B\u8BD5\u5185\u5BB94"
+    remart: 
+    pointto: -1
+    showact: 1
+    actSmall: 
+    direct: 2
+    isclear: 1
+    isanim: 0
+    actanim: 
+    startX: 0
+    startY: 0
+    endX: 0
+    endY: 0
+    actspeed: 1
+    runother: 0
+    runlater: 0
+    iscam: 0
+    camMoveX: 0
+    camMoveY: 0
+    switchType: 0
+    switchYes: 0
+    switchNo: 0
+    chooseTagYes: 
+    chooseTagNo: 
+    mapchange: 0
+  - id: 5
+    context: "\u6D4B\u8BD5\u5BF9\u8BDD111"
+    remart: 
+    pointto: 6
+    showact: 1
+    actSmall: 
+    direct: 1
+    isclear: 0
+    isanim: 0
+    actanim: 
+    startX: 0
+    startY: 0
+    endX: 0
+    endY: 0
+    actspeed: 1
+    runother: 0
+    runlater: 0
+    iscam: 0
+    camMoveX: 0
+    camMoveY: 0
+    switchType: 0
+    switchYes: 0
+    switchNo: 0
+    chooseTagYes: 
+    chooseTagNo: 
+    mapchange: 0
+  - id: 6
+    context: "\u6D4B\u8BD5\u5BF9\u8BDD112"
+    remart: 
+    pointto: 7
+    showact: 1
+    actSmall: 
+    direct: 2
+    isclear: 0
+    isanim: 0
+    actanim: 
+    startX: 0
+    startY: 0
+    endX: 0
+    endY: 0
+    actspeed: 1
+    runother: 0
+    runlater: 0
+    iscam: 0
+    camMoveX: 0
+    camMoveY: 0
+    switchType: 0
+    switchYes: 0
+    switchNo: 0
+    chooseTagYes: 
+    chooseTagNo: 
+    mapchange: 0
+  - id: 7
+    context: "\u6D4B\u8BD5\u5BF9\u8BDD113"
+    remart: 
+    pointto: -1
+    showact: 1
+    actSmall: 
+    direct: 1
+    isclear: 1
+    isanim: 0
+    actanim: 
+    startX: 0
+    startY: 0
+    endX: 0
+    endY: 0
+    actspeed: 1
+    runother: 0
+    runlater: 0
+    iscam: 0
+    camMoveX: 0
+    camMoveY: 0
+    switchType: 0
+    switchYes: 0
+    switchNo: 0
+    chooseTagYes: 
+    chooseTagNo: 
+    mapchange: 0
+  - id: 8
+    context: "\u6D4B\u8BD5\u5BF9\u8BDD114"
+    remart: 
+    pointto: 9
+    showact: 1
+    actSmall: 
+    direct: 1
+    isclear: 0
+    isanim: 0
+    actanim: 
+    startX: 0
+    startY: 0
+    endX: 0
+    endY: 0
+    actspeed: 1
+    runother: 0
+    runlater: 0
+    iscam: 0
+    camMoveX: 0
+    camMoveY: 0
+    switchType: 0
+    switchYes: 0
+    switchNo: 0
+    chooseTagYes: 
+    chooseTagNo: 
+    mapchange: 0
+  - id: 9
+    context: "\u6D4B\u8BD5\u5BF9\u8BDD115"
+    remart: 
+    pointto: -1
+    showact: 1
+    actSmall: 
+    direct: 1
+    isclear: 0
+    isanim: 0
+    actanim: 
+    startX: 0
+    startY: 0
+    endX: 0
+    endY: 0
+    actspeed: 1
+    runother: 0
+    runlater: 0
+    iscam: 0
+    camMoveX: 0
+    camMoveY: 0
+    switchType: 0
+    switchYes: 0
+    switchNo: 0
+    chooseTagYes: 
+    chooseTagNo: 
+    mapchange: 0
+  - id: 10
+    context: "\u4E3B\u7EBF1\u5B8C\u6210\u5BF9\u8BDD"
+    remart: 
+    pointto: -1
+    showact: 2
+    actSmall: 
+    direct: 1
+    isclear: 0
+    isanim: 0
+    actanim: 
+    startX: 0
+    startY: 0
+    endX: 0
+    endY: 0
+    actspeed: 1
+    runother: 0
+    runlater: 0
+    iscam: 0
+    camMoveX: 0
+    camMoveY: 0
+    switchType: 0
+    switchYes: 0
+    switchNo: 0
+    chooseTagYes: 
+    chooseTagNo: 
+    mapchange: 0
+  - id: 11
+    context: "\u666E\u901A\u5BF9\u8BDD11111"
+    remart: 
+    pointto: -1
+    showact: 1
+    actSmall: 
+    direct: 1
+    isclear: 0
+    isanim: 0
+    actanim: 
+    startX: 0
+    startY: 0
+    endX: 0
+    endY: 0
+    actspeed: 1
+    runother: 0
+    runlater: 0
+    iscam: 0
+    camMoveX: 0
+    camMoveY: 0
+    switchType: 0
+    switchYes: 0
+    switchNo: 0
+    chooseTagYes: 
+    chooseTagNo: 
+    mapchange: 0
+  - id: 12
+    context: "\u666E\u901A\u5BF9\u8BDD22222"
+    remart: 
+    pointto: -1
+    showact: 2
+    actSmall: 
+    direct: 1
+    isclear: 0
+    isanim: 0
+    actanim: 
+    startX: 0
+    startY: 0
+    endX: 0
+    endY: 0
+    actspeed: 1
+    runother: 0
+    runlater: 0
+    iscam: 0
+    camMoveX: 0
+    camMoveY: 0
+    switchType: 0
+    switchYes: 0
+    switchNo: 0
+    chooseTagYes: 
+    chooseTagNo: 
+    mapchange: 0
+  - id: 13
+    context: "\u672A\u5B8C\u6210\u7684\u5BF9\u8BDD"
+    remart: 
+    pointto: -1
+    showact: 2
+    actSmall: 
+    direct: 1
+    isclear: 0
+    isanim: 0
+    actanim: 
+    startX: 0
+    startY: 0
+    endX: 0
+    endY: 0
+    actspeed: 1
+    runother: 0
+    runlater: 0
+    iscam: 0
+    camMoveX: 0
+    camMoveY: 0
+    switchType: 0
+    switchYes: 0
+    switchNo: 0
+    chooseTagYes: 
+    chooseTagNo: 
+    mapchange: 0
+  - id: 14
+    context: "\u8D60\u9001\u7269\u54C1\u5BF9\u8BDD"
+    remart: 
+    pointto: -1
+    showact: 2
+    actSmall: 
+    direct: 1
+    isclear: 0
+    isanim: 0
+    actanim: 
+    startX: 0
+    startY: 0
+    endX: 0
+    endY: 0
+    actspeed: 1
+    runother: 0
+    runlater: 0
+    iscam: 0
+    camMoveX: 0
+    camMoveY: 0
+    switchType: 0
+    switchYes: 0
+    switchNo: 0
+    chooseTagYes: 
+    chooseTagNo: 
+    mapchange: 0
+  - id: 15
+    context: "\u8BA4\u8BC6\u5BF9\u8BDD"
+    remart: 
+    pointto: -1
+    showact: 2
+    actSmall: 
+    direct: 1
+    isclear: 0
+    isanim: 0
+    actanim: 
+    startX: 0
+    startY: 0
+    endX: 0
+    endY: 0
+    actspeed: 1
+    runother: 0
+    runlater: 0
+    iscam: 0
+    camMoveX: 0
+    camMoveY: 0
+    switchType: 0
+    switchYes: 0
+    switchNo: 0
+    chooseTagYes: 
+    chooseTagNo: 
+    mapchange: 0
+  - id: 16
+    context: "\u719F\u6089\u5BF9\u8BDD"
+    remart: 
+    pointto: -1
+    showact: 2
+    actSmall: 
+    direct: 1
+    isclear: 0
+    isanim: 0
+    actanim: 
+    startX: 0
+    startY: 0
+    endX: 0
+    endY: 0
+    actspeed: 1
+    runother: 0
+    runlater: 0
+    iscam: 0
+    camMoveX: 0
+    camMoveY: 0
+    switchType: 0
+    switchYes: 0
+    switchNo: 0
+    chooseTagYes: 
+    chooseTagNo: 
+    mapchange: 0
+  - id: 17
+    context: "\u4EB2\u5BC6\u5BF9\u8BDD\uFF0C\u554A\u554A\u554A\u554A\u554A\u554A\u554A\u554A\u554A\u554A\u554A\u554A\u554A\u554A\u554A\u554A\u554A\u554A\u554A\u554A\u554A\u554A\u554A\u554A\u554A\u554A\u554A\u554A\u554A\u554A\u554A\u554A\u554A\u554A\u554A\u554A\u554A\u554A\u554A\u554A\u554A\u554A\u554A\u554A\u554A\u554A\u554A\u554A\u554A"
+    remart: 
+    pointto: -1
+    showact: 2
+    actSmall: 
+    direct: 1
+    isclear: 0
+    isanim: 0
+    actanim: 
+    startX: 0
+    startY: 0
+    endX: 0
+    endY: 0
+    actspeed: 1
+    runother: 0
+    runlater: 0
+    iscam: 0
+    camMoveX: 0
+    camMoveY: 0
+    switchType: 0
+    switchYes: 0
+    switchNo: 0
+    chooseTagYes: 
+    chooseTagNo: 
+    mapchange: 0
+  - id: 18
+    context: "\u666E\u901A\u793C\u7269\u5BF9\u8BDD"
+    remart: 
+    pointto: -1
+    showact: 2
+    actSmall: 
+    direct: 1
+    isclear: 0
+    isanim: 0
+    actanim: 
+    startX: 0
+    startY: 0
+    endX: 0
+    endY: 0
+    actspeed: 1
+    runother: 0
+    runlater: 0
+    iscam: 0
+    camMoveX: 0
+    camMoveY: 0
+    switchType: 0
+    switchYes: 0
+    switchNo: 0
+    chooseTagYes: 
+    chooseTagNo: 
+    mapchange: 0
+  - id: 19
+    context: "\u4E00\u822C\u793C\u7269\u5BF9\u8BDD"
+    remart: 
+    pointto: -1
+    showact: 2
+    actSmall: 
+    direct: 1
+    isclear: 0
+    isanim: 0
+    actanim: 
+    startX: 0
+    startY: 0
+    endX: 0
+    endY: 0
+    actspeed: 1
+    runother: 0
+    runlater: 0
+    iscam: 0
+    camMoveX: 0
+    camMoveY: 0
+    switchType: 0
+    switchYes: 0
+    switchNo: 0
+    chooseTagYes: 
+    chooseTagNo: 
+    mapchange: 0
+  - id: 20
+    context: "\u559C\u6B22\u793C\u7269\u5BF9\u8BDD"
+    remart: 
+    pointto: -1
+    showact: 2
+    actSmall: 
+    direct: 1
+    isclear: 0
+    isanim: 0
+    actanim: 
+    startX: 0
+    startY: 0
+    endX: 0
+    endY: 0
+    actspeed: 1
+    runother: 0
+    runlater: 0
+    iscam: 0
+    camMoveX: 0
+    camMoveY: 0
+    switchType: 0
+    switchYes: 0
+    switchNo: 0
+    chooseTagYes: 
+    chooseTagNo: 
+    mapchange: 0
+  - id: 21
+    context: "\u653E\u5F03\u4EFB\u52A1\u5BF9\u8BDD"
+    remart: 
+    pointto: -1
+    showact: 2
+    actSmall: 
+    direct: 1
+    isclear: 0
+    isanim: 0
+    actanim: 
+    startX: 0
+    startY: 0
+    endX: 0
+    endY: 0
+    actspeed: 1
+    runother: 0
+    runlater: 0
+    iscam: 0
+    camMoveX: 0
+    camMoveY: 0
+    switchType: 0
+    switchYes: 0
+    switchNo: 0
+    chooseTagYes: 
+    chooseTagNo: 
+    mapchange: 0
+  - id: 22
+    context: "\u8BF7\u4F60\u63A5\u53D7\u4E2A\u4EBA\u4EFB\u52A11"
+    remart: 
+    pointto: -2
+    showact: 2
+    actSmall: 
+    direct: 1
+    isclear: 0
+    isanim: 0
+    actanim: 
+    startX: 0
+    startY: 0
+    endX: 0
+    endY: 0
+    actspeed: 1
+    runother: 0
+    runlater: 0
+    iscam: 0
+    camMoveX: 0
+    camMoveY: 0
+    switchType: 0
+    switchYes: 25
+    switchNo: 26
+    chooseTagYes: 
+    chooseTagNo: 
+    mapchange: 0
+  - id: 23
+    context: "\u8FD8\u6CA1\u6709\u5B8C\u6210\u5417"
+    remart: 
+    pointto: -1
+    showact: 2
+    actSmall: 
+    direct: 1
+    isclear: 0
+    isanim: 0
+    actanim: 
+    startX: 0
+    startY: 0
+    endX: 0
+    endY: 0
+    actspeed: 1
+    runother: 0
+    runlater: 0
+    iscam: 0
+    camMoveX: 0
+    camMoveY: 0
+    switchType: 0
+    switchYes: 0
+    switchNo: 0
+    chooseTagYes: 
+    chooseTagNo: 
+    mapchange: 0
+  - id: 24
+    context: "\u771F\u9057\u61BE\u4F60\u653E\u5F03\u4E86\u4EFB\u52A1"
+    remart: 
+    pointto: -1
+    showact: 2
+    actSmall: 
+    direct: 1
+    isclear: 0
+    isanim: 0
+    actanim: 
+    startX: 0
+    startY: 0
+    endX: 0
+    endY: 0
+    actspeed: 1
+    runother: 0
+    runlater: 0
+    iscam: 0
+    camMoveX: 0
+    camMoveY: 0
+    switchType: 0
+    switchYes: 0
+    switchNo: 0
+    chooseTagYes: 
+    chooseTagNo: 
+    mapchange: 0
+  - id: 25
+    context: "\u611F\u8C22\u4F60\u63A5\u53D7\u4EFB\u52A1"
+    remart: 
+    pointto: -1
+    showact: 2
+    actSmall: 
+    direct: 1
+    isclear: 0
+    isanim: 0
+    actanim: 
+    startX: 0
+    startY: 0
+    endX: 0
+    endY: 0
+    actspeed: 1
+    runother: 0
+    runlater: 0
+    iscam: 0
+    camMoveX: 0
+    camMoveY: 0
+    switchType: 0
+    switchYes: 0
+    switchNo: 0
+    chooseTagYes: 
+    chooseTagNo: 
+    mapchange: 0
+  - id: 26
+    context: "\u6253\u6270\u4F60\u4E86\uFF0C\u8BF7\u518D\u6765\u627E\u6211"
+    remart: 
+    pointto: -1
+    showact: 2
+    actSmall: 
+    direct: 1
+    isclear: 0
+    isanim: 0
+    actanim: 
+    startX: 0
+    startY: 0
+    endX: 0
+    endY: 0
+    actspeed: 1
+    runother: 0
+    runlater: 0
+    iscam: 0
+    camMoveX: 0
+    camMoveY: 0
+    switchType: 0
+    switchYes: 0
+    switchNo: 0
+    chooseTagYes: 
+    chooseTagNo: 
+    mapchange: 0
+  - id: 27
+    context: 
+    remart: 
+    pointto: 28
+    showact: 1
+    actSmall: 
+    direct: 0
+    isclear: 0
+    isanim: 0
+    actanim: 
+    startX: 0
+    startY: 0
+    endX: 0
+    endY: 0
+    actspeed: 0
+    runother: 0
+    runlater: 0
+    iscam: 1
+    camMoveX: 0
+    camMoveY: 0
+    switchType: 0
+    switchYes: 0
+    switchNo: 0
+    chooseTagYes: 
+    chooseTagNo: 
+    mapchange: 0
+  - id: 28
+    context: 
+    remart: 
+    pointto: 29
+    showact: 1
+    actSmall: 
+    direct: 0
+    isclear: 0
+    isanim: 0
+    actanim: 
+    startX: 0
+    startY: 0
+    endX: 0
+    endY: 0
+    actspeed: 1
+    runother: 0
+    runlater: 0
+    iscam: 0
+    camMoveX: 0
+    camMoveY: 0
+    switchType: 0
+    switchYes: 0
+    switchNo: 0
+    chooseTagYes: 
+    chooseTagNo: 
+    mapchange: 0
+  - id: 29
+    context: "\u4E00\u8DEF\u98A0\u7C38\u8F9B\u82E6\u4E86\uFF0C\u8389\u8389\u4E1D\u5973\u58EB\u3002"
+    remart: 
+    pointto: 30
+    showact: 1
+    actSmall: 
+    direct: 1
+    isclear: 0
+    isanim: 0
+    actanim: 
+    startX: 0
+    startY: 0
+    endX: 0
+    endY: 0
+    actspeed: 0
+    runother: 0
+    runlater: 0
+    iscam: 0
+    camMoveX: 0
+    camMoveY: 0
+    switchType: 0
+    switchYes: 0
+    switchNo: 0
+    chooseTagYes: 
+    chooseTagNo: 
+    mapchange: 0
+  - id: 30
+    context: "\u60A8\u89C1\u5916\u4E86\uFF0C\u4E0D\u8FC7\u8FD9\u4E00\u8DEF\u771F\u591F\u8FDC\u7684\u3002"
+    remart: 
+    pointto: 31
+    showact: 24
+    actSmall: 
+    direct: 2
+    isclear: 0
+    isanim: 0
+    actanim: 
+    startX: 0
+    startY: 0
+    endX: 0
+    endY: 0
+    actspeed: 0
+    runother: 0
+    runlater: 0
+    iscam: 0
+    camMoveX: 0
+    camMoveY: 0
+    switchType: 0
+    switchYes: 0
+    switchNo: 0
+    chooseTagYes: 
+    chooseTagNo: 
+    mapchange: 0
+  - id: 31
+    context: "\u4E0D\u77E5\u9053\u6751\u5B50\u91CC\u9047\u5230\u4E86\u4EC0\u4E48\u9EBB\u70E6\u4E8B\uFF1F"
+    remart: 
+    pointto: 32
+    showact: 24
+    actSmall: 
+    direct: 2
+    isclear: 0
+    isanim: 0
+    actanim: 
+    startX: 0
+    startY: 0
+    endX: 0
+    endY: 0
+    actspeed: 0
+    runother: 0
+    runlater: 0
+    iscam: 0
+    camMoveX: 0
+    camMoveY: 0
+    switchType: 0
+    switchYes: 0
+    switchNo: 0
+    chooseTagYes: 
+    chooseTagNo: 
+    mapchange: 0
+  - id: 32
+    context: "\u8FD8\u662F\u7B49\u4F60\u5148\u5B89\u7F6E\u597D\u518D\u89E3\u51B3\u5427\u3002"
+    remart: 
+    pointto: 33
+    showact: 1
+    actSmall: 
+    direct: 1
+    isclear: 0
+    isanim: 0
+    actanim: 
+    startX: 0
+    startY: 0
+    endX: 0
+    endY: 0
+    actspeed: 0
+    runother: 0
+    runlater: 0
+    iscam: 0
+    camMoveX: 0
+    camMoveY: 0
+    switchType: 0
+    switchYes: 0
+    switchNo: 0
+    chooseTagYes: 
+    chooseTagNo: 
+    mapchange: 0
+  - id: 33
+    context: "\u8FD9\u4F4D\u662F\u84DD\u5BB6\u7684\u7BA1\u5BB6\uFF0C\u6211\u62DC\u6258\u4E86\u5B83\u6765\u5E2E\u4F60\u642C\u8FD0\u884C\u674E\u4E0A\u5C71\u3002"
+    remart: 
+    pointto: 34
+    showact: 1
+    actSmall: 
+    direct: 1
+    isclear: 0
+    isanim: 0
+    actanim: 
+    startX: 0
+    startY: 0
+    endX: 0
+    endY: 0
+    actspeed: 0
+    runother: 0
+    runlater: 0
+    iscam: 0
+    camMoveX: 0
+    camMoveY: 0
+    switchType: 0
+    switchYes: 0
+    switchNo: 0
+    chooseTagYes: 
+    chooseTagNo: 
+    mapchange: 0
+  - id: 34
+    context: 
+    remart: 
+    pointto: 35
+    showact: 16
+    actSmall: 
+    direct: 0
+    isclear: 0
+    isanim: 0
+    actanim: 
+    startX: 0
+    startY: 0
+    endX: 2.5
+    endY: 0.8
+    actspeed: 2
+    runother: 0
+    runlater: 0
+    iscam: 0
+    camMoveX: 0
+    camMoveY: 0
+    switchType: 0
+    switchYes: 0
+    switchNo: 0
+    chooseTagYes: 
+    chooseTagNo: 
+    mapchange: 0
+  - id: 35
+    context: "\u8389\u8389\u65AF\u5973\u58EB\u60A8\u597D"
+    remart: 
+    pointto: 36
+    showact: 16
+    actSmall: 
+    direct: 1
+    isclear: 0
+    isanim: 0
+    actanim: 
+    startX: 0
+    startY: 0
+    endX: 0
+    endY: 0
+    actspeed: 0
+    runother: 0
+    runlater: 0
+    iscam: 0
+    camMoveX: 0
+    camMoveY: 0
+    switchType: 0
+    switchYes: 0
+    switchNo: 0
+    chooseTagYes: 
+    chooseTagNo: 
+    mapchange: 0
+  - id: 36
+    context: "\u9A6C\u8F66\u5F85\u4F1A\u4F1A\u4EA4\u7ED9\u6211\u7BA1\u7406\uFF0C\u6211\u4F1A\u628A\u60A8\u548C\u60A8\u7684\u884C\u674E\u9001\u5230\u540E\u5C71\u7684\u5DE5\u574A\u91CC\u3002"
+    remart: 
+    pointto: 37
+    showact: 16
+    actSmall: 
+    direct: 1
+    isclear: 0
+    isanim: 0
+    actanim: 
+    startX: 0
+    startY: 0
+    endX: 0
+    endY: 0
+    actspeed: 0
+    runother: 0
+    runlater: 0
+    iscam: 0
+    camMoveX: 0
+    camMoveY: 0
+    switchType: 0
+    switchYes: 0
+    switchNo: 0
+    chooseTagYes: 
+    chooseTagNo: 
+    mapchange: 0
+  - id: 37
+    context: "\u54E6...\u4F60\u597D\uFF0C\u8C22\u8C22\u4F60\u3002"
+    remart: 
+    pointto: 38
+    showact: 24
+    actSmall: 
+    direct: 2
+    isclear: 0
+    isanim: 0
+    actanim: 
+    startX: 0
+    startY: 0
+    endX: 0
+    endY: 0
+    actspeed: 0
+    runother: 0
+    runlater: 0
+    iscam: 0
+    camMoveX: 0
+    camMoveY: 0
+    switchType: 0
+    switchYes: 0
+    switchNo: 0
+    chooseTagYes: 
+    chooseTagNo: 
+    mapchange: 0
+  - id: 38
+    context: "\u6211\u4E0D\u4F4F\u5728\u6751\u5B50\u91CC\u5417\uFF1F"
+    remart: 
+    pointto: 39
+    showact: 24
+    actSmall: 
+    direct: 2
+    isclear: 0
+    isanim: 0
+    actanim: 
+    startX: 0
+    startY: 0
+    endX: 0
+    endY: 0
+    actspeed: 0
+    runother: 0
+    runlater: 0
+    iscam: 0
+    camMoveX: 0
+    camMoveY: 0
+    switchType: 0
+    switchYes: 0
+    switchNo: 0
+    chooseTagYes: 
+    chooseTagNo: 
+    mapchange: 0
+  - id: 39
+    context: "\u5982\u679C\u4F60\u60F3\u4E5F\u53EF\u4EE5\u5B89\u6392\u5728\u6751\u5B50\u91CC\uFF0C\u4F46\u662F\u5927\u9B54\u5973\u4E4B\u524D\u7684\u5DE5\u574A\u5728\u540E\u5C71\u3002"
+    remart: 
+    pointto: 40
+    showact: 1
+    actSmall: 
+    direct: 1
+    isclear: 0
+    isanim: 0
+    actanim: 
+    startX: 0
+    startY: 0
+    endX: 0
+    endY: 0
+    actspeed: 0
+    runother: 0
+    runlater: 0
+    iscam: 0
+    camMoveX: 0
+    camMoveY: 0
+    switchType: 0
+    switchYes: 0
+    switchNo: 0
+    chooseTagYes: 
+    chooseTagNo: 
+    mapchange: 0
+  - id: 40
+    context: "\u90A3\u91CC\u6709\u5F88\u591A\u5979\u7559\u4E0B\u7684\u5DE5\u5177\uFF0C\u76F8\u6BD4\u4E4B\u4E0B\u5728\u5DE5\u574A\u91CC\u4F1A\u66F4\u65B9\u4FBF\u4E00\u4E9B\u3002"
+    remart: 
+    pointto: 41
+    showact: 1
+    actSmall: 
+    direct: 1
+    isclear: 0
+    isanim: 0
+    actanim: 
+    startX: 0
+    startY: 0
+    endX: 0
+    endY: 0
+    actspeed: 0
+    runother: 0
+    runlater: 0
+    iscam: 0
+    camMoveX: 0
+    camMoveY: 0
+    switchType: 0
+    switchYes: 0
+    switchNo: 0
+    chooseTagYes: 
+    chooseTagNo: 
+    mapchange: 0
+  - id: 41
+    context: "\u90A3\u6211\u5E08\u5085\u5462\uFF0C\u5979\u53BB\u54EA\u91CC\u4E86\uFF1F"
+    remart: 
+    pointto: 42
+    showact: 24
+    actSmall: 
+    direct: 2
+    isclear: 0
+    isanim: 0
+    actanim: 
+    startX: 0
+    startY: 0
+    endX: 0
+    endY: 0
+    actspeed: 0
+    runother: 0
+    runlater: 0
+    iscam: 0
+    camMoveX: 0
+    camMoveY: 0
+    switchType: 0
+    switchYes: 0
+    switchNo: 0
+    chooseTagYes: 
+    chooseTagNo: 
+    mapchange: 0
+  - id: 42
+    context: "\u8FD9\u4E2A...\u6211\u4E5F\u4E0D\u6E05\u695A\uFF0C\u5927\u9B54\u5973\u53EA\u7559\u4E86\u5C01\u4FE1\u3002"
+    remart: 
+    pointto: 43
+    showact: 1
+    actSmall: 
+    direct: 1
+    isclear: 0
+    isanim: 0
+    actanim: 
+    startX: 0
+    startY: 0
+    endX: 0
+    endY: 0
+    actspeed: 0
+    runother: 0
+    runlater: 0
+    iscam: 0
+    camMoveX: 0
+    camMoveY: 0
+    switchType: 0
+    switchYes: 0
+    switchNo: 0
+    chooseTagYes: 
+    chooseTagNo: 
+    mapchange: 0
+  - id: 43
+    context: "\u4FE1\u4E0A\u8BF4\u7531\u4F60\u6765\u63A5\u66FF\u5979\uFF0C\u7136\u540E\u5979\u5C31\u4E0D\u89C1\u4E86\u3002"
+    remart: 
+    pointto: 44
+    showact: 1
+    actSmall: 
+    direct: 1
+    isclear: 0
+    isanim: 0
+    actanim: 
+    startX: 0
+    startY: 0
+    endX: 0
+    endY: 0
+    actspeed: 0
+    runother: 0
+    runlater: 0
+    iscam: 0
+    camMoveX: 0
+    camMoveY: 0
+    switchType: 0
+    switchYes: 0
+    switchNo: 0
+    chooseTagYes: 
+    chooseTagNo: 
+    mapchange: 0
+  - id: 44
+    context: ...
+    remart: 
+    pointto: 45
+    showact: 24
+    actSmall: 
+    direct: 2
+    isclear: 0
+    isanim: 0
+    actanim: 
+    startX: 0
+    startY: 0
+    endX: 0
+    endY: 0
+    actspeed: 0
+    runother: 0
+    runlater: 0
+    iscam: 0
+    camMoveX: 0
+    camMoveY: 0
+    switchType: 0
+    switchYes: 0
+    switchNo: 0
+    chooseTagYes: 
+    chooseTagNo: 
+    mapchange: 0
+  - id: 45
+    context: "\u771F\u4E0D\u9760\u8C31\u3002"
+    remart: 
+    pointto: 46
+    showact: 24
+    actSmall: 
+    direct: 2
+    isclear: 0
+    isanim: 0
+    actanim: 
+    startX: 0
+    startY: 0
+    endX: 0
+    endY: 0
+    actspeed: 0
+    runother: 0
+    runlater: 0
+    iscam: 0
+    camMoveX: 0
+    camMoveY: 0
+    switchType: 0
+    switchYes: 0
+    switchNo: 0
+    chooseTagYes: 
+    chooseTagNo: 
+    mapchange: 0
+  - id: 46
+    context: "\u90A3\u5C01\u4FE1\u7B49\u4F60\u5B89\u7F6E\u597D\u4E86\u53EF\u4EE5\u6765\u6211\u8FD9\u91CC\u53D6\uFF0C\u6211\u9700\u8981\u56DE\u53BB\u627E\u4E00\u627E\uFF0C\u8FD8\u6709\u4E00\u4E9B\u5176\u4ED6\u7684\u4E1C\u897F\u8981\u4EA4\u7ED9\u4F60\u3002"
+    remart: 
+    pointto: 47
+    showact: 1
+    actSmall: 
+    direct: 1
+    isclear: 0
+    isanim: 0
+    actanim: 
+    startX: 0
+    startY: 0
+    endX: 0
+    endY: 0
+    actspeed: 0
+    runother: 0
+    runlater: 0
+    iscam: 0
+    camMoveX: 0
+    camMoveY: 0
+    switchType: 0
+    switchYes: 0
+    switchNo: 0
+    chooseTagYes: 
+    chooseTagNo: 
+    mapchange: 0
+  - id: 47
+    context: "\u539F\u8C05\u6211\u817F\u811A\u4E0D\u4FBF\uFF0C\u5C31\u4E0D\u548C\u4F60\u4EEC\u4E0A\u5C71\u4E86\uFF0C\u5269\u4E0B\u7684\u5C31\u4EA4\u7ED9\u7BA1\u5BB6\u4E86\u3002"
+    remart: 
+    pointto: 48
+    showact: 1
+    actSmall: 
+    direct: 1
+    isclear: 0
+    isanim: 0
+    actanim: 
+    startX: 0
+    startY: 0
+    endX: 0
+    endY: 0
+    actspeed: 0
+    runother: 0
+    runlater: 0
+    iscam: 0
+    camMoveX: 0
+    camMoveY: 0
+    switchType: 0
+    switchYes: 0
+    switchNo: 0
+    chooseTagYes: 
+    chooseTagNo: 
+    mapchange: 0
+  - id: 48
+    context: "\u8BF7\u968F\u6211\u6765\u5427\u3002"
+    remart: 
+    pointto: -1
+    showact: 16
+    actSmall: 
+    direct: 1
+    isclear: 0
+    isanim: 0
+    actanim: 
+    startX: 0
+    startY: 0
+    endX: 0
+    endY: 0
+    actspeed: 0
+    runother: 0
+    runlater: 0
+    iscam: 0
+    camMoveX: 0
+    camMoveY: 0
+    switchType: 0
+    switchYes: 0
+    switchNo: 0
+    chooseTagYes: 
+    chooseTagNo: 
+    mapchange: 0
+  - id: 49
+    context: 
+    remart: 
+    pointto: 50
+    showact: 0
+    actSmall: 
+    direct: 0
+    isclear: 0
+    isanim: 0
+    actanim: 
+    startX: 0
+    startY: 0
+    endX: 0
+    endY: 0
+    actspeed: 0
+    runother: 0
+    runlater: 0
+    iscam: 1
+    camMoveX: 2
+    camMoveY: 0
+    switchType: 0
+    switchYes: 0
+    switchNo: 0
+    chooseTagYes: 
+    chooseTagNo: 
+    mapchange: 0
+  - id: 50
+    context: 
+    remart: 
+    pointto: 51
+    showact: 0
+    actSmall: 
+    direct: 0
+    isclear: 0
+    isanim: 0
+    actanim: 
+    startX: 0
+    startY: 0
+    endX: 0
+    endY: 0
+    actspeed: 0
+    runother: 0
+    runlater: 0
+    iscam: 1
+    camMoveX: -2
+    camMoveY: 0
+    switchType: 0
+    switchYes: 0
+    switchNo: 0
+    chooseTagYes: 
+    chooseTagNo: 
+    mapchange: 0
+  - id: 51
+    context: 
+    remart: 
+    pointto: 52
+    showact: 24
+    actSmall: 
+    direct: 0
+    isclear: 0
+    isanim: 1
+    actanim: like
+    startX: 0
+    startY: 0
+    endX: 0
+    endY: 0
+    actspeed: 0
+    runother: 0
+    runlater: 0
+    iscam: 0
+    camMoveX: 0
+    camMoveY: 0
+    switchType: 0
+    switchYes: 0
+    switchNo: 0
+    chooseTagYes: 
+    chooseTagNo: 
+    mapchange: 0
+  - id: 52
+    context: "\u8FD8\u86EE\u5E72\u51C0\u7684\u561B\u3002"
+    remart: 
+    pointto: 53
+    showact: 24
+    actSmall: 
+    direct: 2
+    isclear: 1
+    isanim: 0
+    actanim: 
+    startX: 0
+    startY: 0
+    endX: 0
+    endY: 0
+    actspeed: 0
+    runother: 0
+    runlater: 0
+    iscam: 0
+    camMoveX: 0
+    camMoveY: 0
+    switchType: 0
+    switchYes: 0
+    switchNo: 0
+    chooseTagYes: 
+    chooseTagNo: 
+    mapchange: 0
+  - id: 53
+    context: "\u5DE5\u574A\u5DF2\u7ECF\u63D0\u524D\u6574\u7406\u8FC7\u4E86\uFF0C\u60A8\u7684\u884C\u674E\u5C31\u4EA4\u7ED9\u60A8\u81EA\u5DF1\u6446\u653E\u4E86\u3002"
+    remart: 
+    pointto: 54
+    showact: 16
+    actSmall: 
+    direct: 1
+    isclear: 0
+    isanim: 0
+    actanim: 
+    startX: 0
+    startY: 0
+    endX: 0
+    endY: 0
+    actspeed: 0
+    runother: 0
+    runlater: 0
+    iscam: 0
+    camMoveX: 0
+    camMoveY: 0
+    switchType: 0
+    switchYes: 0
+    switchNo: 0
+    chooseTagYes: 
+    chooseTagNo: 
+    mapchange: 0
+  - id: 54
+    context: "\u5C4B\u540E\u6709\u4E00\u5757\u7530\u5DF2\u7ECF\u63D0\u524D\u6253\u7406\u597D\u4E86\uFF0C\u60A8\u53EF\u4EE5\u79CD\u4E00\u4E9B\u60A8\u559C\u6B22\u7684\u4E1C\u897F\u3002"
+    remart: 
+    pointto: 55
+    showact: 16
+    actSmall: 
+    direct: 1
+    isclear: 0
+    isanim: 0
+    actanim: 
+    startX: 0
+    startY: 0
+    endX: 0
+    endY: 0
+    actspeed: 0
+    runother: 0
+    runlater: 0
+    iscam: 0
+    camMoveX: 0
+    camMoveY: 0
+    switchType: 0
+    switchYes: 0
+    switchNo: 0
+    chooseTagYes: 
+    chooseTagNo: 
+    mapchange: 0
+  - id: 55
+    context: "\u79CD\u7530\u7684\u5DE5\u5177\u7A0D\u540E\u60A8\u53EF\u4EE5\u53BB\u519C\u573A\u6770\u91CC\u592B\u90A3\u91CC\u9886\u4E00\u4E9B\u3002"
+    remart: 
+    pointto: 56
+    showact: 16
+    actSmall: 
+    direct: 1
+    isclear: 0
+    isanim: 0
+    actanim: 
+    startX: 0
+    startY: 0
+    endX: 0
+    endY: 0
+    actspeed: 0
+    runother: 0
+    runlater: 0
+    iscam: 0
+    camMoveX: 0
+    camMoveY: 0
+    switchType: 0
+    switchYes: 0
+    switchNo: 0
+    chooseTagYes: 
+    chooseTagNo: 
+    mapchange: 0
+  - id: 56
+    context: "\u6CA1\u4EC0\u4E48\u4E8B\u60C5\u7684\u8BDD\u6211\u5C31\u544A\u8F9E\u4E86\u3002"
+    remart: 
+    pointto: 57
+    showact: 16
+    actSmall: 
+    direct: 1
+    isclear: 0
+    isanim: 0
+    actanim: 
+    startX: 0
+    startY: 0
+    endX: 0
+    endY: 0
+    actspeed: 0
+    runother: 0
+    runlater: 0
+    iscam: 0
+    camMoveX: 0
+    camMoveY: 0
+    switchType: 0
+    switchYes: 0
+    switchNo: 0
+    chooseTagYes: 
+    chooseTagNo: 
+    mapchange: 0
+  - id: 57
+    context: "\u8C22\u8C22\u4F60\u3002"
+    remart: 
+    pointto: 58
+    showact: 24
+    actSmall: 
+    direct: 2
+    isclear: 0
+    isanim: 0
+    actanim: 
+    startX: 0
+    startY: 0
+    endX: 0
+    endY: 0
+    actspeed: 0
+    runother: 0
+    runlater: 0
+    iscam: 0
+    camMoveX: 0
+    camMoveY: 0
+    switchType: 0
+    switchYes: 0
+    switchNo: 0
+    chooseTagYes: 
+    chooseTagNo: 
+    mapchange: 0
+  - id: 58
+    context: "\u8981\u7559\u4E0B\u559D\u676F\u8336\u518D\u8D70\u5417\uFF1F"
+    remart: 
+    pointto: 59
+    showact: 24
+    actSmall: 
+    direct: 2
+    isclear: 0
+    isanim: 0
+    actanim: 
+    startX: 0
+    startY: 0
+    endX: 0
+    endY: 0
+    actspeed: 0
+    runother: 0
+    runlater: 0
+    iscam: 0
+    camMoveX: 0
+    camMoveY: 0
+    switchType: 0
+    switchYes: 0
+    switchNo: 0
+    chooseTagYes: 
+    chooseTagNo: 
+    mapchange: 0
+  - id: 59
+    context: ...
+    remart: 
+    pointto: 60
+    showact: 16
+    actSmall: 
+    direct: 1
+    isclear: 0
+    isanim: 0
+    actanim: 
+    startX: 0
+    startY: 0
+    endX: 0
+    endY: 0
+    actspeed: 0
+    runother: 0
+    runlater: 0
+    iscam: 0
+    camMoveX: 0
+    camMoveY: 0
+    switchType: 0
+    switchYes: 0
+    switchNo: 0
+    chooseTagYes: 
+    chooseTagNo: 
+    mapchange: 0
+  - id: 60
+    context: "\u60A8\u7684\u597D\u610F\u6211\u5FC3\u9886\u4E86\u3002"
+    remart: 
+    pointto: 61
+    showact: 16
+    actSmall: 
+    direct: 1
+    isclear: 0
+    isanim: 0
+    actanim: 
+    startX: 0
+    startY: 0
+    endX: 0
+    endY: 0
+    actspeed: 0
+    runother: 0
+    runlater: 0
+    iscam: 0
+    camMoveX: 0
+    camMoveY: 0
+    switchType: 0
+    switchYes: 0
+    switchNo: 0
+    chooseTagYes: 
+    chooseTagNo: 
+    mapchange: 0
+  - id: 61
+    context: "\u60A8\u6574\u7406\u59A5\u5584\u540E\u8BB0\u5F97\u53BB\u62DC\u8BBF\u4E00\u4E0B\u6751\u957F\u3002"
+    remart: 
+    pointto: 62
+    showact: 16
+    actSmall: 
+    direct: 1
+    isclear: 0
+    isanim: 0
+    actanim: 
+    startX: 0
+    startY: 0
+    endX: 0
+    endY: 0
+    actspeed: 0
+    runother: 0
+    runlater: 0
+    iscam: 0
+    camMoveX: 0
+    camMoveY: 0
+    switchType: 0
+    switchYes: 0
+    switchNo: 0
+    chooseTagYes: 
+    chooseTagNo: 
+    mapchange: 0
+  - id: 62
+    context: "\u597D\uFF0C\u6211\u77E5\u9053\u4E86\u3002"
+    remart: 
+    pointto: 63
+    showact: 24
+    actSmall: 
+    direct: 2
+    isclear: 0
+    isanim: 0
+    actanim: 
+    startX: 0
+    startY: 0
+    endX: 0
+    endY: 0
+    actspeed: 0
+    runother: 0
+    runlater: 0
+    iscam: 0
+    camMoveX: 0
+    camMoveY: 0
+    switchType: 0
+    switchYes: 0
+    switchNo: 0
+    chooseTagYes: 
+    chooseTagNo: 
+    mapchange: 0
+  - id: 63
+    context: "\u544A\u8F9E\uFF0C\u8389\u8389\u4E1D\u5973\u58EB\uFF0C\u795D\u60A8\u65E5\u5B89\u3002"
+    remart: 
+    pointto: -1
+    showact: 16
+    actSmall: 
+    direct: 1
+    isclear: 0
+    isanim: 0
+    actanim: 
+    startX: 0
+    startY: 0
+    endX: 0
+    endY: 0
+    actspeed: 0
+    runother: 0
+    runlater: 0
+    iscam: 0
+    camMoveX: 0
+    camMoveY: 0
+    switchType: 0
+    switchYes: 0
+    switchNo: 0
+    chooseTagYes: 
+    chooseTagNo: 
+    mapchange: 0
+  - id: 64
+    context: "\u6709\u4EC0\u4E48\u6211\u80FD\u5E2E\u5FD9\u7684\uFF1F"
+    remart: 
+    pointto: -1
+    showact: 22
+    actSmall: 
+    direct: 1
+    isclear: 0
+    isanim: 0
+    actanim: 
+    startX: 0
+    startY: 0
+    endX: 0
+    endY: 0
+    actspeed: 0
+    runother: 0
+    runlater: 0
+    iscam: 0
+    camMoveX: 0
+    camMoveY: 0
+    switchType: 0
+    switchYes: 0
+    switchNo: 0
+    chooseTagYes: 
+    chooseTagNo: 
+    mapchange: 0
+  - id: 65
+    context: "\u5B9D\u77F3\u5C31\u6682\u65F6\u653E\u5728\u6211\u8FD9\u91CC\u4E86\uFF0C\u660E\u5929\u4F60\u5C31\u53EF\u4EE5\u6765\u53D6\u4E86\u3002"
+    remart: 
+    pointto: -1
+    showact: 22
+    actSmall: 
+    direct: 1
+    isclear: 0
+    isanim: 0
+    actanim: 
+    startX: 0
+    startY: 0
+    endX: 0
+    endY: 0
+    actspeed: 0
+    runother: 0
+    runlater: 0
+    iscam: 0
+    camMoveX: 0
+    camMoveY: 0
+    switchType: 0
+    switchYes: 0
+    switchNo: 0
+    chooseTagYes: 
+    chooseTagNo: 
+    mapchange: 0
+  - id: 66
+    context: "\u4F60\u7ED9\u6211\u7684\u5B9D\u77F3\u8FD8\u5728\u6253\u78E8\uFF0C\u660E\u5929\u624D\u80FD\u5B8C\u6210\uFF0C\u4E0D\u8981\u7740\u6025\u3002"
+    remart: 
+    pointto: -1
+    showact: 22
+    actSmall: 
+    direct: 1
+    isclear: 0
+    isanim: 0
+    actanim: 
+    startX: 0
+    startY: 0
+    endX: 0
+    endY: 0
+    actspeed: 0
+    runother: 0
+    runlater: 0
+    iscam: 0
+    camMoveX: 0
+    camMoveY: 0
+    switchType: 0
+    switchYes: 0
+    switchNo: 0
+    chooseTagYes: 
+    chooseTagNo: 
+    mapchange: 0
+  - id: 67
+    context: "\u5B9D\u77F3\u5DF2\u7ECF\u6253\u78E8\u597D\u4E86\uFF0C\u76F8\u4FE1\u4F60\u4F1A\u559C\u6B22\u7684\u3002"
+    remart: 
+    pointto: -1
+    showact: 22
+    actSmall: 
+    direct: 1
+    isclear: 0
+    isanim: 0
+    actanim: 
+    startX: 0
+    startY: 0
+    endX: 0
+    endY: 0
+    actspeed: 0
+    runother: 0
+    runlater: 0
+    iscam: 0
+    camMoveX: 0
+    camMoveY: 0
+    switchType: 0
+    switchYes: 0
+    switchNo: 0
+    chooseTagYes: 
+    chooseTagNo: 
+    mapchange: 0
+  - id: 68
+    context: "\u597D\u7684\uFF01\u4EA4\u7ED9\u6211\u5427\uFF0C\u4F46\u662F\u4F60\u5F97\u7A0D\u7B49\u6211\u4E00\u4F1A\u3002"
+    remart: 
+    pointto: -1
+    showact: 22
+    actSmall: 
+    direct: 1
+    isclear: 0
+    isanim: 0
+    actanim: 
+    startX: 0
+    startY: 0
+    endX: 0
+    endY: 0
+    actspeed: 0
+    runother: 0
+    runlater: 0
+    iscam: 0
+    camMoveX: 0
+    camMoveY: 0
+    switchType: 0
+    switchYes: 0
+    switchNo: 0
+    chooseTagYes: 
+    chooseTagNo: 
+    mapchange: 0
+  - id: 69
+    context: "\u6709\u5C0F\u5B69\u8D70\u4E22\uFF0C\u53BB\u627E"
+    remart: 
+    pointto: -1
+    showact: 1
+    actSmall: 
+    direct: 1
+    isclear: 0
+    isanim: 0
+    actanim: 
+    startX: 0
+    startY: 0
+    endX: 0
+    endY: 0
+    actspeed: 0
+    runother: 0
+    runlater: 0
+    iscam: 0
+    camMoveX: 0
+    camMoveY: 0
+    switchType: 0
+    switchYes: 0
+    switchNo: 0
+    chooseTagYes: 
+    chooseTagNo: 
+    mapchange: 0
+  - id: 70
+    context: "\u53D1\u73B0\u4E86\u4EBA\u4E3A\u75D5\u8FF9\uFF0C\u53BB\u627E\u6751\u6C11\u8BE2\u95EE\u4E00\u4E0B\u3002"
+    remart: 
+    pointto: -1
+    showact: 1
+    actSmall: 
+    direct: 1
+    isclear: 0
+    isanim: 0
+    actanim: 
+    startX: 0
+    startY: 0
+    endX: 0
+    endY: 0
+    actspeed: 0
+    runother: 0
+    runlater: 0
+    iscam: 0
+    camMoveX: 0
+    camMoveY: 0
+    switchType: 0
+    switchYes: 0
+    switchNo: 0
+    chooseTagYes: 
+    chooseTagNo: 
+    mapchange: 0
+  - id: 71
+    context: "\u6751\u6C11\u8868\u793A\u4E0D\u77E5\u9053\u3002A"
+    remart: 
+    pointto: -1
+    showact: 6
+    actSmall: 
+    direct: 1
+    isclear: 0
+    isanim: 0
+    actanim: 
+    startX: 0
+    startY: 0
+    endX: 0
+    endY: 0
+    actspeed: 0
+    runother: 0
+    runlater: 0
+    iscam: 0
+    camMoveX: 0
+    camMoveY: 0
+    switchType: 0
+    switchYes: 0
+    switchNo: 0
+    chooseTagYes: 
+    chooseTagNo: 
+    mapchange: 0
+  - id: 72
+    context: "\u6751\u6C11\u8868\u793A\u4E0D\u77E5\u9053\u3002B"
+    remart: 
+    pointto: -1
+    showact: 7
+    actSmall: 
+    direct: 1
+    isclear: 0
+    isanim: 0
+    actanim: 
+    startX: 0
+    startY: 0
+    endX: 0
+    endY: 0
+    actspeed: 0
+    runother: 0
+    runlater: 0
+    iscam: 0
+    camMoveX: 0
+    camMoveY: 0
+    switchType: 0
+    switchYes: 0
+    switchNo: 0
+    chooseTagYes: 
+    chooseTagNo: 
+    mapchange: 0
+  - id: 73
+    context: "\u6751\u6C11\u8868\u793A\u4E0D\u77E5\u9053\u3002C"
+    remart: 
+    pointto: -1
+    showact: 14
+    actSmall: 
+    direct: 1
+    isclear: 0
+    isanim: 0
+    actanim: 
+    startX: 0
+    startY: 0
+    endX: 0
+    endY: 0
+    actspeed: 0
+    runother: 0
+    runlater: 0
+    iscam: 0
+    camMoveX: 0
+    camMoveY: 0
+    switchType: 0
+    switchYes: 0
+    switchNo: 0
+    chooseTagYes: 
+    chooseTagNo: 
+    mapchange: 0
+  - id: 74
+    context: "\u6885\u8299\u8868\u793A\u4E0D\u77E5\u9053\uFF0C\u4F46\u6700\u8FD1\u4E22\u4E1C\u897F\u4E86\u3002"
+    remart: 
+    pointto: -1
+    showact: 5
+    actSmall: 
+    direct: 1
+    isclear: 0
+    isanim: 0
+    actanim: 
+    startX: 0
+    startY: 0
+    endX: 0
+    endY: 0
+    actspeed: 0
+    runother: 0
+    runlater: 0
+    iscam: 0
+    camMoveX: 0
+    camMoveY: 0
+    switchType: 0
+    switchYes: 0
+    switchNo: 0
+    chooseTagYes: 
+    chooseTagNo: 
+    mapchange: 0
+  - id: 75
+    context: "\u4EA4\u4ED8\u6751\u957F\uFF0C\u6751\u957F\u89C9\u5F97\u6CA1\u4EC0\u4E48\u95EE\u9898\uFF0C\u5148\u8FD9\u6837\u5427\u3002"
+    remart: 
+    pointto: -1
+    showact: 1
+    actSmall: 
+    direct: 1
+    isclear: 0
+    isanim: 0
+    actanim: 
+    startX: 0
+    startY: 0
+    endX: 0
+    endY: 0
+    actspeed: 0
+    runother: 0
+    runlater: 0
+    iscam: 0
+    camMoveX: 0
+    camMoveY: 0
+    switchType: 0
+    switchYes: 0
+    switchNo: 0
+    chooseTagYes: 
+    chooseTagNo: 
+    mapchange: 0
+  - id: 76
+    context: "\u4E3B\u52A8\u5E2E\u6885\u8299\u89E3\u51B3\u95EE\u9898\uFF0C\u5979\u548C\u4F60\u8BB2\u4E86\u906D\u9047\uFF0C\u4F60\u60F3\u5148\u770B\u770B\u600E\u4E48\u4E2A\u4E8B\u3002"
+    remart: 
+    pointto: -1
+    showact: 5
+    actSmall: 
+    direct: 1
+    isclear: 0
+    isanim: 0
+    actanim: 
+    startX: 0
+    startY: 0
+    endX: 0
+    endY: 0
+    actspeed: 0
+    runother: 0
+    runlater: 0
+    iscam: 0
+    camMoveX: 0
+    camMoveY: 0
+    switchType: 0
+    switchYes: 0
+    switchNo: 0
+    chooseTagYes: 
+    chooseTagNo: 
+    mapchange: 0
+  - id: 77
+    context: "\u5C0F\u5B69\u8868\u793A\u4E0D\u77E5\u9053A"
+    remart: 
+    pointto: -1
+    showact: 8
+    actSmall: 
+    direct: 1
+    isclear: 0
+    isanim: 0
+    actanim: 
+    startX: 0
+    startY: 0
+    endX: 0
+    endY: 0
+    actspeed: 0
+    runother: 0
+    runlater: 0
+    iscam: 0
+    camMoveX: 0
+    camMoveY: 0
+    switchType: 0
+    switchYes: 0
+    switchNo: 0
+    chooseTagYes: 
+    chooseTagNo: 
+    mapchange: 0
+  - id: 78
+    context: "\u5C0F\u5B69\u8868\u793A\u4E0D\u77E5\u9053B"
+    remart: 
+    pointto: -1
+    showact: 9
+    actSmall: 
+    direct: 1
+    isclear: 0
+    isanim: 0
+    actanim: 
+    startX: 0
+    startY: 0
+    endX: 0
+    endY: 0
+    actspeed: 0
+    runother: 0
+    runlater: 0
+    iscam: 0
+    camMoveX: 0
+    camMoveY: 0
+    switchType: 0
+    switchYes: 0
+    switchNo: 0
+    chooseTagYes: 
+    chooseTagNo: 
+    mapchange: 0
+  - id: 79
+    context: "\u5C0F\u5B69\u8868\u793A\u4E0D\u77E5\u9053C"
+    remart: 
+    pointto: -1
+    showact: 11
+    actSmall: 
+    direct: 1
+    isclear: 0
+    isanim: 0
+    actanim: 
+    startX: 0
+    startY: 0
+    endX: 0
+    endY: 0
+    actspeed: 0
+    runother: 0
+    runlater: 0
+    iscam: 0
+    camMoveX: 0
+    camMoveY: 0
+    switchType: 0
+    switchYes: 0
+    switchNo: 0
+    chooseTagYes: 
+    chooseTagNo: 
+    mapchange: 0
+  - id: 80
+    context: "\u7F57\u5170\u5BF9\u8FD9\u4EF6\u4E8B\u4E0D\u600E\u4E48\u5728\u610F\u3002"
+    remart: 
+    pointto: -1
+    showact: 4
+    actSmall: 
+    direct: 1
+    isclear: 0
+    isanim: 0
+    actanim: 
+    startX: 0
+    startY: 0
+    endX: 0
+    endY: 0
+    actspeed: 0
+    runother: 0
+    runlater: 0
+    iscam: 0
+    camMoveX: 0
+    camMoveY: 0
+    switchType: 0
+    switchYes: 0
+    switchNo: 0
+    chooseTagYes: 
+    chooseTagNo: 
+    mapchange: 0
+  - id: 81
+    context: "\u53D1\u73B0\u7F57\u5170\u5012\u5728\u96D5\u50CF\u524D\u3002\u6751\u957F\u8BA9\u4F60\u56DE\u5BB6\u4F11\u606F\u660E\u5929\u6765\u5E2E\u5FD9\u3002"
+    remart: 
+    pointto: -1
+    showact: 1
+    actSmall: 
+    direct: 1
+    isclear: 0
+    isanim: 0
+    actanim: 
+    startX: 0
+    startY: 0
+    endX: 0
+    endY: 0
+    actspeed: 0
+    runother: 0
+    runlater: 0
+    iscam: 0
+    camMoveX: 0
+    camMoveY: 0
+    switchType: 0
+    switchYes: 0
+    switchNo: 0
+    chooseTagYes: 
+    chooseTagNo: 
+    mapchange: 0
+  - id: 82
+    context: "\u5C0F\u5546\u4EBA\u77E2\u53E3\u5426\u8BA4\u8D23\u4EFB\uFF0C\u5927\u5546\u4EBA\u6253\u7B97\u7ED9\u4F60\u4E00\u4E2A\u836F\u65B9\u3002"
+    remart: 
+    pointto: -1
+    showact: 25
+    actSmall: 
+    direct: 1
+    isclear: 0
+    isanim: 0
+    actanim: 
+    startX: 0
+    startY: 0
+    endX: 0
+    endY: 0
+    actspeed: 0
+    runother: 0
+    runlater: 0
+    iscam: 0
+    camMoveX: 0
+    camMoveY: 0
+    switchType: 0
+    switchYes: 0
+    switchNo: 0
+    chooseTagYes: 
+    chooseTagNo: 
+    mapchange: 0
+  - id: 83
+    context: "\u4F60\u628A\u836F\u7ED9\u4E86\u6885\u8299\u4E8B\u4EF6\u7ED3\u675F\u3002"
+    remart: 
+    pointto: -1
+    showact: 5
+    actSmall: 
+    direct: 1
+    isclear: 0
+    isanim: 0
+    actanim: 
+    startX: 0
+    startY: 0
+    endX: 0
+    endY: 0
+    actspeed: 0
+    runother: 0
+    runlater: 0
+    iscam: 0
+    camMoveX: 0
+    camMoveY: 0
+    switchType: 0
+    switchYes: 0
+    switchNo: 0
+    chooseTagYes: 
+    chooseTagNo: 
+    mapchange: 0
+  - id: 84
+    context: "\u7279\u6B8A\u5BF9\u8BDD\uFF0C\u63D0\u524D\u53D1\u73B0\u4E86\u5C0F\u5B69"
+    remart: 
+    pointto: -1
+    showact: 8
+    actSmall: 
+    direct: 1
+    isclear: 0
+    isanim: 0
+    actanim: 
+    startX: 0
+    startY: 0
+    endX: 0
+    endY: 0
+    actspeed: 0
+    runother: 0
+    runlater: 0
+    iscam: 0
+    camMoveX: 0
+    camMoveY: 0
+    switchType: 0
+    switchYes: 0
+    switchNo: 0
+    chooseTagYes: 
+    chooseTagNo: 
+    mapchange: 0
+  - id: 85
+    context: "\u4F60\u544A\u77E5\u6885\u8299\u4F60\u7684\u53D1\u73B0\uFF0C\u6885\u8299\u5EFA\u8BAE\u4F60\u95EE\u95EE\u7F57\u5170"
+    remart: 
+    pointto: -1
+    showact: 5
+    actSmall: 
+    direct: 1
+    isclear: 0
+    isanim: 0
+    actanim: 
+    startX: 0
+    startY: 0
+    endX: 0
+    endY: 0
+    actspeed: 0
+    runother: 0
+    runlater: 0
+    iscam: 0
+    camMoveX: 0
+    camMoveY: 0
+    switchType: 0
+    switchYes: 0
+    switchNo: 0
+    chooseTagYes: 
+    chooseTagNo: 
+    mapchange: 0
+  - id: 86
+    context: "\u9886\u53D6\u98DF\u7269\uFF0C\u627E\u7F57\u5170"
+    remart: 
+    pointto: -1
+    showact: 5
+    actSmall: 
+    direct: 1
+    isclear: 0
+    isanim: 0
+    actanim: 
+    startX: 0
+    startY: 0
+    endX: 0
+    endY: 0
+    actspeed: 0
+    runother: 0
+    runlater: 0
+    iscam: 0
+    camMoveX: 0
+    camMoveY: 0
+    switchType: 0
+    switchYes: 0
+    switchNo: 0
+    chooseTagYes: 
+    chooseTagNo: 
+    mapchange: 0
+  - id: 87
+    context: "\u8FD8\u6CA1\u5230\u65F6\u95F4\uFF0C\u5F85\u4F1A\u9886"
+    remart: 
+    pointto: -1
+    showact: 5
+    actSmall: 
+    direct: 1
+    isclear: 0
+    isanim: 0
+    actanim: 
+    startX: 0
+    startY: 0
+    endX: 0
+    endY: 0
+    actspeed: 0
+    runother: 0
+    runlater: 0
+    iscam: 0
+    camMoveX: 0
+    camMoveY: 0
+    switchType: 0
+    switchYes: 0
+    switchNo: 0
+    chooseTagYes: 
+    chooseTagNo: 
+    mapchange: 0
+  - id: 88
+    context: "\u5047\u8BBE\u7684\u955C\u5934\u8FC7\u573A\uFF0C\u5207\u6362\u573A\u666F\u5230\u5C4B\u5B50\uFF0C\u4ECE\u9152\u9986\u7EE7\u7EED\u884C\u52A8\u3002"
+    remart: 
+    pointto: 89
+    showact: 5
+    actSmall: 
+    direct: 1
+    isclear: 0
+    isanim: 0
+    actanim: 
+    startX: 0
+    startY: 0
+    endX: 0
+    endY: 0
+    actspeed: 0
+    runother: 0
+    runlater: 0
+    iscam: 0
+    camMoveX: 0
+    camMoveY: 0
+    switchType: 0
+    switchYes: 0
+    switchNo: 0
+    chooseTagYes: 
+    chooseTagNo: 
+    mapchange: 0
+  - id: 89
+    context: "\u6751\u957F\u8BA9\u4F60\u56DE\u53BB\u4F11\u606F\uFF0C\u9152\u9986\u4ECA\u5929\u6253\u70CA\uFF0C\u6751\u6C11\u6D3B\u52A8\u6539\u4E3A\u5728\u5BB6\u3002"
+    remart: 
+    pointto: 90
+    showact: 5
+    actSmall: 
+    direct: 1
+    isclear: 0
+    isanim: 0
+    actanim: 
+    startX: 0
+    startY: 0
+    endX: 0
+    endY: 0
+    actspeed: 0
+    runother: 0
+    runlater: 0
+    iscam: 0
+    camMoveX: 0
+    camMoveY: 0
+    switchType: 0
+    switchYes: 0
+    switchNo: 0
+    chooseTagYes: 
+    chooseTagNo: 
+    mapchange: 0
+  - id: 90
+    context: aaa
+    remart: "\u5207\u56FE"
+    pointto: 91
+    showact: 1
+    actSmall: 
+    direct: 1
+    isclear: 0
+    isanim: 0
+    actanim: 
+    startX: 0
+    startY: 0
+    endX: 0
+    endY: 0
+    actspeed: 0
+    runother: 0
+    runlater: 0
+    iscam: 0
+    camMoveX: 0
+    camMoveY: 0
+    switchType: 0
+    switchYes: 0
+    switchNo: 0
+    chooseTagYes: 
+    chooseTagNo: 
+    mapchange: 0
+  - id: 91
+    context: bbb
+    remart: "\u52A0\u8F7D\u4E00\u4E2Anpc"
+    pointto: 92
+    showact: 5
+    actSmall: 
+    direct: 1
+    isclear: 0
+    isanim: 0
+    actanim: 
+    startX: 0
+    startY: 0
+    endX: 0
+    endY: 0
+    actspeed: 0
+    runother: 0
+    runlater: 0
+    iscam: 0
+    camMoveX: 0
+    camMoveY: 0
+    switchType: 0
+    switchYes: 0
+    switchNo: 0
+    chooseTagYes: 
+    chooseTagNo: 
+    mapchange: 0
+  - id: 92
+    context: "\u5E76\u53D1\u5B8C\u5BF9\u8BDD"
+    remart: 
+    pointto: -1
+    showact: 1
+    actSmall: 
+    direct: 1
+    isclear: 0
+    isanim: 0
+    actanim: 
+    startX: 0
+    startY: 0
+    endX: 0
+    endY: 0
+    actspeed: 0
+    runother: 0
+    runlater: 0
+    iscam: 0
+    camMoveX: 0
+    camMoveY: 0
+    switchType: 0
+    switchYes: 0
+    switchNo: 0
+    chooseTagYes: 
+    chooseTagNo: 
+    mapchange: 0
+  - id: 93
+    context: "\u7F57\u5170\u5E94\u8BE5\u4F11\u606F"
+    remart: 
+    pointto: -1
+    showact: 24
+    actSmall: 
+    direct: 1
+    isclear: 0
+    isanim: 0
+    actanim: 
+    startX: 0
+    startY: 0
+    endX: 0
+    endY: 0
+    actspeed: 0
+    runother: 0
+    runlater: 0
+    iscam: 0
+    camMoveX: 0
+    camMoveY: 0
+    switchType: 0
+    switchYes: 0
+    switchNo: 0
+    chooseTagYes: 
+    chooseTagNo: 
+    mapchange: 0
+  - id: 94
+    context: "\u7F57\u5170\u60C5\u51B5\u4E0D\u89C1\u597D\u8F6C\uFF0C\u4F60\u51B3\u5B9A\u95EE\u95EE\u5546\u4EBA"
+    remart: 
+    pointto: -1
+    showact: 5
+    actSmall: 
+    direct: 1
+    isclear: 0
+    isanim: 0
+    actanim: 
+    startX: 0
+    startY: 0
+    endX: 0
+    endY: 0
+    actspeed: 0
+    runother: 0
+    runlater: 0
+    iscam: 0
+    camMoveX: 0
+    camMoveY: 0
+    switchType: 0
+    switchYes: 0
+    switchNo: 0
+    chooseTagYes: 
+    chooseTagNo: 
+    mapchange: 0
+  - id: 95
+    context: "\u7B2C\u4E00\u6B21\u5149\u4E34\u5546\u5E97\uFF0C\u4ECB\u7ECD\u5F88\u591A"
+    remart: 
+    pointto: -1
+    showact: 1
+    actSmall: 
+    direct: 1
+    isclear: 0
+    isanim: 0
+    actanim: 
+    startX: 0
+    startY: 0
+    endX: 0
+    endY: 0
+    actspeed: 0
+    runother: 0
+    runlater: 0
+    iscam: 0
+    camMoveX: 0
+    camMoveY: 0
+    switchType: 0
+    switchYes: 0
+    switchNo: 0
+    chooseTagYes: 
+    chooseTagNo: 
+    mapchange: 0
+  - id: 96
+    context: "\u91CD\u590D\u5149\u4E34\u5546\u5E97\uFF0C\u901A\u7528\u7B80\u77ED\u5BF9\u8BDD"
+    remart: 
+    pointto: -1
+    showact: 1
+    actSmall: 
+    direct: 1
+    isclear: 0
+    isanim: 0
+    actanim: 
+    startX: 0
+    startY: 0
+    endX: 0
+    endY: 0
+    actspeed: 0
+    runother: 0
+    runlater: 0
+    iscam: 0
+    camMoveX: 0
+    camMoveY: 0
+    switchType: 0
+    switchYes: 0
+    switchNo: 0
+    chooseTagYes: 
+    chooseTagNo: 
+    mapchange: 0
+  - id: 97
+    context: 
+    remart: 
+    pointto: 98
+    showact: 0
+    actSmall: 
+    direct: 0
+    isclear: 0
+    isanim: 0
+    actanim: 
+    startX: 0
+    startY: 0
+    endX: 0
+    endY: 0
+    actspeed: 0
+    runother: 0
+    runlater: 0
+    iscam: 1
+    camMoveX: 13
+    camMoveY: -11
+    switchType: 0
+    switchYes: 0
+    switchNo: 0
+    chooseTagYes: 
+    chooseTagNo: 
+    mapchange: 0
+  - id: 98
+    context: "\u53D1\u751F\u4EC0\u4E48\u4E8B\u4E86"
+    remart: 
+    pointto: 100
+    showact: 24
+    actSmall: 
+    direct: 1
+    isclear: 0
+    isanim: 0
+    actanim: 
+    startX: 0
+    startY: 0
+    endX: 0
+    endY: 0
+    actspeed: 0
+    runother: 0
+    runlater: 0
+    iscam: 0
+    camMoveX: 0
+    camMoveY: 0
+    switchType: 0
+    switchYes: 0
+    switchNo: 0
+    chooseTagYes: 
+    chooseTagNo: 
+    mapchange: 0
+  - id: 99
+    context: "\u5546\u961F\u8D54\u507F"
+    remart: 
+    pointto: -1
+    showact: 25
+    actSmall: 
+    direct: 1
+    isclear: 0
+    isanim: 0
+    actanim: 
+    startX: 0
+    startY: 0
+    endX: 0
+    endY: 0
+    actspeed: 0
+    runother: 0
+    runlater: 0
+    iscam: 0
+    camMoveX: 0
+    camMoveY: 0
+    switchType: 0
+    switchYes: 0
+    switchNo: 0
+    chooseTagYes: 
+    chooseTagNo: 
+    mapchange: 0
+  - id: 100
+    context: 
+    remart: 
+    pointto: -1
+    showact: 0
+    actSmall: 
+    direct: 0
+    isclear: 0
+    isanim: 0
+    actanim: 
+    startX: 0
+    startY: 0
+    endX: 0
+    endY: 0
+    actspeed: 0
+    runother: 0
+    runlater: 0
+    iscam: 1
+    camMoveX: 0
+    camMoveY: 0
+    switchType: 0
+    switchYes: 0
+    switchNo: 0
+    chooseTagYes: 
+    chooseTagNo: 
+    mapchange: 0
+  - id: 101
+    context: "\u627E\u5230\u4E86\u5A03\u5A03\uFF0C\u4F46\u662F\u7834\u635F\u4E86\uFF0C\u6709\u5F88\u591A\u811A\u5370\uFF0C\u53BB\u56DE\u590D\u5965\u68EE"
+    remart: 
+    pointto: -1
+    showact: 24
+    actSmall: 
+    direct: 1
+    isclear: 0
+    isanim: 0
+    actanim: 
+    startX: 0
+    startY: 0
+    endX: 0
+    endY: 0
+    actspeed: 0
+    runother: 0
+    runlater: 0
+    iscam: 0
+    camMoveX: 0
+    camMoveY: 0
+    switchType: 0
+    switchYes: 0
+    switchNo: 0
+    chooseTagYes: 
+    chooseTagNo: 
+    mapchange: 0
+  - id: 102
+    context: "\u6709\u4E2A\u7834\u635F\u5A03\u5A03\uFF0C\u548C\u811A\u5370\uFF0C\u770B\u6765\u53D1\u751F\u4E86\u4EC0\u4E48"
+    remart: 
+    pointto: -1
+    showact: 24
+    actSmall: 
+    direct: 1
+    isclear: 0
+    isanim: 0
+    actanim: 
+    startX: 0
+    startY: 0
+    endX: 0
+    endY: 0
+    actspeed: 0
+    runother: 0
+    runlater: 0
+    iscam: 0
+    camMoveX: 0
+    camMoveY: 0
+    switchType: 0
+    switchYes: 0
+    switchNo: 0
+    chooseTagYes: 
+    chooseTagNo: 
+    mapchange: 0
+  - id: 103
+    context: "\u6751\u957F\u627E\u4F60\u4FEE\u6865"
+    remart: 
+    pointto: -1
+    showact: 1
+    actSmall: 
+    direct: 1
+    isclear: 0
+    isanim: 0
+    actanim: 
+    startX: 0
+    startY: 0
+    endX: 0
+    endY: 0
+    actspeed: 0
+    runother: 0
+    runlater: 0
+    iscam: 0
+    camMoveX: 0
+    camMoveY: 0
+    switchType: 0
+    switchYes: 0
+    switchNo: 0
+    chooseTagYes: 
+    chooseTagNo: 
+    mapchange: 0
+  - id: 104
+    context: "\u94C1\u5320\u6B63\u5728\u4FEE\u6865"
+    remart: 
+    pointto: -1
+    showact: 22
+    actSmall: 
+    direct: 1
+    isclear: 0
+    isanim: 0
+    actanim: 
+    startX: 0
+    startY: 0
+    endX: 0
+    endY: 0
+    actspeed: 0
+    runother: 0
+    runlater: 0
+    iscam: 0
+    camMoveX: 0
+    camMoveY: 0
+    switchType: 0
+    switchYes: 0
+    switchNo: 0
+    chooseTagYes: 
+    chooseTagNo: 
+    mapchange: 0
+  - id: 105
+    context: "\u94C1\u5320\u4FEE\u5B8C\u6865\u4E86"
+    remart: 
+    pointto: -1
+    showact: 22
+    actSmall: 
+    direct: 1
+    isclear: 0
+    isanim: 0
+    actanim: 
+    startX: 0
+    startY: 0
+    endX: 0
+    endY: 0
+    actspeed: 0
+    runother: 0
+    runlater: 0
+    iscam: 0
+    camMoveX: 0
+    camMoveY: 0
+    switchType: 0
+    switchYes: 0
+    switchNo: 0
+    chooseTagYes: 
+    chooseTagNo: 
+    mapchange: 0
+  - id: 106
+    context: "\u94C1\u5320\u5728\u4FEE\u5C0F\u5C4B"
+    remart: 
+    pointto: -1
+    showact: 22
+    actSmall: 
+    direct: 1
+    isclear: 0
+    isanim: 0
+    actanim: 
+    startX: 0
+    startY: 0
+    endX: 0
+    endY: 0
+    actspeed: 0
+    runother: 0
+    runlater: 0
+    iscam: 0
+    camMoveX: 0
+    camMoveY: 0
+    switchType: 0
+    switchYes: 0
+    switchNo: 0
+    chooseTagYes: 
+    chooseTagNo: 
+    mapchange: 0
+  - id: 107
+    context: "\u730E\u4EBA\u6765\u5BA2\u5957\u4E24\u53E5"
+    remart: 
+    pointto: -1
+    showact: 23
+    actSmall: 
+    direct: 1
+    isclear: 0
+    isanim: 0
+    actanim: 
+    startX: 0
+    startY: 0
+    endX: 0
+    endY: 0
+    actspeed: 0
+    runother: 0
+    runlater: 0
+    iscam: 0
+    camMoveX: 0
+    camMoveY: 0
+    switchType: 0
+    switchYes: 0
+    switchNo: 0
+    chooseTagYes: 
+    chooseTagNo: 
+    mapchange: 0
+  - id: 108
+    context: "\u6709\u4EBA\u6572\u95E8"
+    remart: 
+    pointto: -1
+    showact: 0
+    actSmall: 
+    direct: 0
+    isclear: 0
+    isanim: 0
+    actanim: 
+    startX: 0
+    startY: 0
+    endX: 0
+    endY: 0
+    actspeed: 0
+    runother: 0
+    runlater: 0
+    iscam: 0
+    camMoveX: 0
+    camMoveY: 0
+    switchType: 0
+    switchYes: 0
+    switchNo: 0
+    chooseTagYes: 
+    chooseTagNo: 
+    mapchange: 0
+  - id: 109
+    context: "\u82B1\u5E97\u59B9\u59B9\u8BA9\u4F60\u53BB\u6751\u5B50\u5E2E\u5FD9"
+    remart: 
+    pointto: -1
+    showact: 5
+    actSmall: 
+    direct: 1
+    isclear: 0
+    isanim: 0
+    actanim: 
+    startX: 0
+    startY: 0
+    endX: 0
+    endY: 0
+    actspeed: 0
+    runother: 0
+    runlater: 0
+    iscam: 0
+    camMoveX: 0
+    camMoveY: 0
+    switchType: 0
+    switchYes: 0
+    switchNo: 0
+    chooseTagYes: 
+    chooseTagNo: 
+    mapchange: 0

@@ -1,0 +1,6 @@
+id,startpoint,explain,frontAnim,lateAnim,loadmap,camX,camY,isclearNpc,showActid,showPos,showDirect
+int,int,string,int,int,int,int,int,bool,string,string,string
+id,开始节点指向plot表,注释,特殊前置动画索引序号(巴士,特殊后置动画索引序号,入场地图,相机位置x,位置y,是否清理npc,出场人物,出场位置x,朝向
+1,27,入场动画剧情,101,,1001,-3,0,1,24|1|2|3|14|16,0#-2|0#2|-1.5#3|-2.5#2.8|1.2#3|2.5#2.8,3|1|1|1|1|1
+2,10,人物对话,100,,,,,,,,
+3,97,围栏损坏测试,,,,,,,,,

@@ -1,0 +1,1303 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f73c14251e439ce4a85f0c723395767a, type: 3}
+  m_Name: t_Quest_data
+  m_EditorClassIdentifier: 
+  asset:
+  - id: 1
+    npcid: 0
+    title: "\u5B66\u4E60\u8015\u79CD"
+    describe: "\u548C\u519C\u573A\u4E3B\u4EA4\u8C08\uFF0C\u83B7\u5F97\u8015\u79CD\u7684\u9053\u5177\u3002\uFF08\u519C\u573A\u5728\u6751\u5B50\u7684\u4E1C\u65B9\uFF09"
+    questLevel: 0
+    questWeight: 0
+    questType: 4
+    targetID: 6
+    targetNum: 1
+    specialAct: 0
+    specialNum: 0
+    isGive: 0
+    limitTime: 0
+    rewardID: 8|9
+    rewardNum: 5|7
+    isSign: 0
+    isMain: 0
+    talkFront: 0
+    talkplot: 0
+    talkExtraPlot: 
+    talknoplot: 0
+    istrustCheck: 0
+    timelimit: 0
+  - id: 2
+    npcid: 0
+    title: "\u9B54\u6CD5\u4E0E\u5B9D\u77F3"
+    describe: "\u548C\u94C1\u5320\u4EA4\u8C08\uFF0C\u4E86\u89E3\u5982\u4F55\u6253\u9020\u9B54\u5973\u7684\u6212\u6307\u3002\uFF08\u94C1\u5320\u5728\u6751\u5B50\u7684\u897F\u5357\u65B9\uFF09"
+    questLevel: 0
+    questWeight: 0
+    questType: 4
+    targetID: 22
+    targetNum: 1
+    specialAct: 0
+    specialNum: 0
+    isGive: 0
+    limitTime: 0
+    rewardID: 
+    rewardNum: 
+    isSign: 0
+    isMain: 0
+    talkFront: 0
+    talkplot: 0
+    talkExtraPlot: 
+    talknoplot: 0
+    istrustCheck: 0
+    timelimit: 0
+  - id: 3
+    npcid: 0
+    title: "\u9274\u5B9A\u672A\u77E5\u7684\u77F3\u5934"
+    describe: "\u548Cxx\u4EA4\u8C08\uFF0C\u4E86\u89E3\u5982\u4F55\u9274\u5B9A\u77F3\u5934\u3002\uFF08xx\u4F4F\u5728\u94C1\u5320\u7684\u5317\u65B9\uFF09"
+    questLevel: 0
+    questWeight: 0
+    questType: 4
+    targetID: 21
+    targetNum: 1
+    specialAct: 0
+    specialNum: 0
+    isGive: 0
+    limitTime: 0
+    rewardID: 
+    rewardNum: 
+    isSign: 0
+    isMain: 0
+    talkFront: 0
+    talkplot: 0
+    talkExtraPlot: 
+    talknoplot: 0
+    istrustCheck: 0
+    timelimit: 0
+  - id: 4
+    npcid: 22
+    title: "\u6253\u9020\u6212\u6307"
+    describe: "\u83B7\u5F97\u4E00\u5757\u5F69\u8272\u77F3\u82F1\u4EA4\u7ED9\u94C1\u5320\uFF0C\u8BA9\u4ED6\u5E2E\u4F60\u6253\u9020\u7279\u6B8A\u7684\u6212\u6307\u3002"
+    questLevel: 0
+    questWeight: 0
+    questType: 1
+    targetID: 1
+    targetNum: 1
+    specialAct: 1
+    specialNum: 6
+    isGive: 0
+    limitTime: 0
+    rewardID: 
+    rewardNum: 
+    isSign: 0
+    isMain: 0
+    talkFront: 0
+    talkplot: 0
+    talkExtraPlot: 
+    talknoplot: 0
+    istrustCheck: 0
+    timelimit: 0
+  - id: 5
+    npcid: 0
+    title: "\u59D4\u6258\u4E0E\u58F0\u671B"
+    describe: "\u5B8C\u6210\u4EFB\u610F\u4E00\u4E2A\u59D4\u6258\uFF0C\u79EF\u7D2F\u58F0\u671B\u3002\u59D4\u6258\u53EF\u4EE5\u5728\u6751\u5B50\u5317\u65B9\u7684\u544A\u793A\u677F\u4E0A\u63A5\u53D6\u3002"
+    questLevel: 4
+    questWeight: 0
+    questType: 1
+    targetID: 
+    targetNum: 
+    specialAct: 2
+    specialNum: 7
+    isGive: 0
+    limitTime: 0
+    rewardID: 
+    rewardNum: 
+    isSign: 0
+    isMain: 0
+    talkFront: 0
+    talkplot: 0
+    talkExtraPlot: 
+    talknoplot: 0
+    istrustCheck: 0
+    timelimit: 0
+  - id: 6
+    npcid: 3
+    title: "\u6D4B\u8BD5\u4EFB\u52A16"
+    describe: 44446
+    questLevel: 0
+    questWeight: 0
+    questType: 1
+    targetID: 
+    targetNum: 
+    specialAct: 3
+    specialNum: 8
+    isGive: 0
+    limitTime: 0
+    rewardID: 
+    rewardNum: 
+    isSign: 1
+    isMain: 0
+    talkFront: 0
+    talkplot: 0
+    talkExtraPlot: 
+    talknoplot: 0
+    istrustCheck: 0
+    timelimit: 0
+  - id: 7
+    npcid: 0
+    title: "\u521D\u6765\u4E4D\u5230"
+    describe: "\u548C\u6751\u957F\u5BF9\u8BDD"
+    questLevel: 0
+    questWeight: 0
+    questType: 4
+    targetID: 1
+    targetNum: 1
+    specialAct: 0
+    specialNum: 0
+    isGive: 0
+    limitTime: 0
+    rewardID: 
+    rewardNum: 
+    isSign: 0
+    isMain: 1
+    talkFront: 0
+    talkplot: 10
+    talkExtraPlot: 
+    talknoplot: 0
+    istrustCheck: 0
+    timelimit: 0
+  - id: 8
+    npcid: 2
+    title: "\u5BF9\u8BDD\u4EFB\u52A1111"
+    describe: "\u548Cnpc\u6D4B\u8BD53\u53F7\uFF0C1\u53F7\u5BF9\u8BDD"
+    questLevel: 0
+    questWeight: 0
+    questType: 0
+    targetID: 3|1
+    targetNum: 1|1
+    specialAct: 0
+    specialNum: 0
+    isGive: 0
+    limitTime: 0
+    rewardID: 
+    rewardNum: 
+    isSign: 1
+    isMain: 0
+    talkFront: 0
+    talkplot: 11
+    talkExtraPlot: 
+    talknoplot: 13
+    istrustCheck: 0
+    timelimit: 0
+  - id: 9
+    npcid: 0
+    title: "\u5BF9\u8BDD\u4EFB\u52A1222"
+    describe: "\u548Cnpc\u6D4B\u8BD52\u53F7\u5BF9\u8BDD\u666E\u901A\u4EFB\u52A1"
+    questLevel: 0
+    questWeight: 0
+    questType: 4
+    targetID: 2
+    targetNum: 1
+    specialAct: 0
+    specialNum: 0
+    isGive: 0
+    limitTime: 0
+    rewardID: 
+    rewardNum: 
+    isSign: 0
+    isMain: 0
+    talkFront: 0
+    talkplot: 12
+    talkExtraPlot: 
+    talknoplot: 0
+    istrustCheck: 0
+    timelimit: 0
+  - id: 10
+    npcid: 2
+    title: "\u4E2A\u4EBA\u4EFB\u52A1"
+    describe: "\u548Cnpc1\u5BF9\u8BDD"
+    questLevel: 0
+    questWeight: 0
+    questType: 0
+    targetID: 1
+    targetNum: 1
+    specialAct: 0
+    specialNum: 0
+    isGive: 1
+    limitTime: 0
+    rewardID: 
+    rewardNum: 
+    isSign: 0
+    isMain: 0
+    talkFront: 22
+    talkplot: 12
+    talkExtraPlot: 
+    talknoplot: 23
+    istrustCheck: 0
+    timelimit: 0
+  - id: 11
+    npcid: 2
+    title: "\u597D\u611F\u4EFB\u52A1"
+    describe: "\u548Cnpc1\u5BF9\u8BDD"
+    questLevel: 0
+    questWeight: 0
+    questType: 0
+    targetID: 1
+    targetNum: 1
+    specialAct: 0
+    specialNum: 0
+    isGive: 1
+    limitTime: 0
+    rewardID: 
+    rewardNum: 
+    isSign: 0
+    isMain: 0
+    talkFront: 22
+    talkplot: 12
+    talkExtraPlot: 
+    talknoplot: 23
+    istrustCheck: 0
+    timelimit: 0
+  - id: 12
+    npcid: 0
+    title: "\u521D\u5165\u6751\u5E84"
+    describe: "\u548C\u6751\u957F\u5BF9\u8BDD"
+    questLevel: 0
+    questWeight: 0
+    questType: 4
+    targetID: 1
+    targetNum: 1
+    specialAct: 0
+    specialNum: 0
+    isGive: 0
+    limitTime: 0
+    rewardID: 
+    rewardNum: 
+    isSign: 0
+    isMain: 1
+    talkFront: 0
+    talkplot: 10
+    talkExtraPlot: 
+    talknoplot: 0
+    istrustCheck: 0
+    timelimit: 0
+  - id: 13
+    npcid: 0
+    title: "\u63A2\u8BBF\u4F24\u8005"
+    describe: "\u82B1\u5E97\u59B9\u59B9\u5728\u91CE\u5916\u53D7\u5230\u4E86\u602A\u7269\u7684\u653B\u51FB\uFF0C\u53BB\u63A2\u671B\u4E00\u4E0B\u5979\u4E86\u89E3\u5979\u7684\u7684\u75C5\u60C5\u3002\u6751\u957F\u544A\u8BC9\u4F60\u82B1\u5E97\u7684\u4F4D\u7F6E\u5728\u6751\u5B50\u7684\u5357\u65B9\uFF0C\u662F\u4E00\u4E2A\u7C89\u8272\u5C4B\u9876\u7684\u623F\u5B50\u3002"
+    questLevel: 0
+    questWeight: 0
+    questType: 4
+    targetID: 13
+    targetNum: 1
+    specialAct: 0
+    specialNum: 0
+    isGive: 0
+    limitTime: 0
+    rewardID: 79
+    rewardNum: 3
+    isSign: 0
+    isMain: 1
+    talkFront: 0
+    talkplot: 10
+    talkExtraPlot: 
+    talknoplot: 0
+    istrustCheck: 0
+    timelimit: 0
+  - id: 14
+    npcid: 13
+    title: "\u5236\u4F5C\u89E3\u836F"
+    describe: "\u5236\u4F5C\u4E00\u4EFD\u89E3\u6BD2\u836F\u4EA4\u7ED9\u82B1\u5E97\u59B9\u59B9\u3002"
+    questLevel: 0
+    questWeight: 0
+    questType: 1
+    targetID: 66
+    targetNum: 1
+    specialAct: 0
+    specialNum: 0
+    isGive: 0
+    limitTime: 0
+    rewardID: 
+    rewardNum: 
+    isSign: 0
+    isMain: 1
+    talkFront: 0
+    talkplot: 10
+    talkExtraPlot: 
+    talknoplot: 13
+    istrustCheck: 0
+    timelimit: 0
+  - id: 15
+    npcid: 12
+    title: "\u51FB\u9000\u602A\u7269"
+    describe: "\u51FB\u8D25\u6751\u5B50\u90CA\u5916\u7684\u602A\u7269\uFF0C\u636E\u82B1\u5E97\u59D0\u59D0\u8BF4\u602A\u7269\u5728\u6751\u5B50\u7684\u4E1C\u5317\u65B9\u3002"
+    questLevel: 0
+    questWeight: 1001
+    questType: 5
+    targetID: 6
+    targetNum: 1
+    specialAct: 0
+    specialNum: 0
+    isGive: 0
+    limitTime: 0
+    rewardID: 
+    rewardNum: 
+    isSign: 0
+    isMain: 1
+    talkFront: 0
+    talkplot: 10
+    talkExtraPlot: 
+    talknoplot: 13
+    istrustCheck: 0
+    timelimit: 0
+  - id: 16
+    npcid: 0
+    title: "\u56DE\u590D\u6751\u957F"
+    describe: "\u5371\u673A\u6682\u544A\u4E00\u6BB5\u843D\uFF0C\u548C\u6751\u957F\u8C08\u8C08\u544A\u77E5\u4ED6\u6700\u8FD1\u53D1\u751F\u7684\u4E8B\u3002"
+    questLevel: 0
+    questWeight: 0
+    questType: 4
+    targetID: 1
+    targetNum: 1
+    specialAct: 0
+    specialNum: 0
+    isGive: 0
+    limitTime: 0
+    rewardID: 
+    rewardNum: 
+    isSign: 0
+    isMain: 1
+    talkFront: 0
+    talkplot: 10
+    talkExtraPlot: 
+    talknoplot: 0
+    istrustCheck: 0
+    timelimit: 0
+  - id: 17
+    npcid: 0
+    title: "\u83B7\u5F97\u4FE1\u4EFB"
+    describe: "\u6751\u6C11\u4EEC\u5BF9\u521D\u6765\u4E4D\u5230\u7684\u9B54\u5973\u8FD8\u5F88\u964C\u751F\uFF0C\u83B7\u5F97\u8DB3\u591F\u7684\u58F0\u671B\u6765\u8D62\u5F97\u6751\u6C11\u7684\u4FE1\u4EFB\u3002\uFF08\u53EF\u4EE5\u901A\u8FC7\u5B8C\u6210\u65E5\u5E38\u544A\u793A\u677F\u7684\u4EFB\u52A1\u7D2F\u8BA1\u58F0\u671B\uFF09"
+    questLevel: 0
+    questWeight: 1002
+    questType: 5
+    targetID: 5
+    targetNum: 100
+    specialAct: 0
+    specialNum: 0
+    isGive: 0
+    limitTime: 0
+    rewardID: 1
+    rewardNum: 5
+    isSign: 0
+    isMain: 0
+    talkFront: 0
+    talkplot: 0
+    talkExtraPlot: 
+    talknoplot: 0
+    istrustCheck: 1
+    timelimit: 0
+  - id: 18
+    npcid: 0
+    title: "\u7A81\u53D1\u4E8B\u4EF6"
+    describe: "\u548C\u6751\u957F\u5BF9\u8BDD"
+    questLevel: 0
+    questWeight: 0
+    questType: 4
+    targetID: 1
+    targetNum: 1
+    specialAct: 0
+    specialNum: 0
+    isGive: 0
+    limitTime: 0
+    rewardID: 
+    rewardNum: 
+    isSign: 0
+    isMain: 1
+    talkFront: 0
+    talkplot: 69
+    talkExtraPlot: 
+    talknoplot: 0
+    istrustCheck: 1
+    timelimit: 0
+  - id: 19
+    npcid: 0
+    title: "\u5BFB\u627E\u6258\u5BBE"
+    describe: "\u6258\u5BBE\u4E0D\u89C1\u4E86\uFF0C\u6751\u5B50\u91CC\u90FD\u627E\u904D\u4E86\uFF0C\u8BF4\u4E0D\u5B9A\u5077\u5077\u53BB\u4E86\u5C71\u4E0A\u3002"
+    questLevel: 0
+    questWeight: 0
+    questType: 5
+    targetID: 8
+    targetNum: 1
+    specialAct: 0
+    specialNum: 0
+    isGive: 0
+    limitTime: 0
+    rewardID: 
+    rewardNum: 
+    isSign: 0
+    isMain: 1
+    talkFront: 0
+    talkplot: 10
+    talkExtraPlot: 
+    talknoplot: 0
+    istrustCheck: 0
+    timelimit: 0
+  - id: 20
+    npcid: 0
+    title: "\u56DE\u590D\u6751\u957F"
+    describe: "\u6258\u5BBE\u5DF2\u7ECF\u5E73\u5B89\u4E0B\u5C71\uFF0C\u53BB\u627E\u6751\u957F\u6C47\u62A5\u6B64\u4E8B\u3002"
+    questLevel: 0
+    questWeight: 0
+    questType: 4
+    targetID: 1
+    targetNum: 1
+    specialAct: 0
+    specialNum: 0
+    isGive: 0
+    limitTime: 0
+    rewardID: 
+    rewardNum: 
+    isSign: 0
+    isMain: 1
+    talkFront: 0
+    talkplot: 70
+    talkExtraPlot: 
+    talknoplot: 0
+    istrustCheck: 0
+    timelimit: 0
+  - id: 21
+    npcid: 0
+    title: "\u8BE2\u95EE\u6751\u6C11"
+    describe: "\u6751\u957F\u89C9\u5F97\u53EF\u80FD\u6709\u53EF\u7591\u7684\u4EBA\u6DF7\u8FDB\u6751\u5B50\u4E86\uFF0C\u53BB\u95EE\u95EE\u6751\u6C11\u7684\u6D88\u606F\u3002"
+    questLevel: 0
+    questWeight: 0
+    questType: 0
+    targetID: 5|6|7|16
+    targetNum: 1|1|1|1
+    specialAct: 0
+    specialNum: 0
+    isGive: 0
+    limitTime: 0
+    rewardID: 
+    rewardNum: 
+    isSign: 0
+    isMain: 1
+    talkFront: 0
+    talkplot: 0
+    talkExtraPlot: 74|71|72|73
+    talknoplot: 0
+    istrustCheck: 0
+    timelimit: 0
+  - id: 22
+    npcid: 0
+    title: "\u4EA4\u4ED8\u6751\u957F"
+    describe: "\u5E76\u6CA1\u6709\u4EC0\u4E48\u6709\u7528\u7684\u7EBF\u7D22\uFF0C\u6C47\u62A5\u6751\u957F\u3002"
+    questLevel: 0
+    questWeight: 0
+    questType: 4
+    targetID: 1
+    targetNum: 1
+    specialAct: 0
+    specialNum: 0
+    isGive: 0
+    limitTime: 0
+    rewardID: 
+    rewardNum: 
+    isSign: 0
+    isMain: 1
+    talkFront: 0
+    talkplot: 75
+    talkExtraPlot: 
+    talknoplot: 0
+    istrustCheck: 0
+    timelimit: 0
+  - id: 23
+    npcid: 0
+    title: "\u6885\u8299\u7684\u56F0\u6270"
+    describe: "\u548C\u6885\u8299\u8C08\u8C08"
+    questLevel: 0
+    questWeight: 0
+    questType: 4
+    targetID: 5
+    targetNum: 1
+    specialAct: 0
+    specialNum: 0
+    isGive: 0
+    limitTime: 0
+    rewardID: 
+    rewardNum: 
+    isSign: 0
+    isMain: 1
+    talkFront: 0
+    talkplot: 76
+    talkExtraPlot: 
+    talknoplot: 0
+    istrustCheck: 0
+    timelimit: 0
+  - id: 24
+    npcid: 0
+    title: "\u548C\u5B69\u5B50\u4EEC\u4E86\u89E3\u8BE6\u60C5"
+    describe: 
+    questLevel: 0
+    questWeight: 0
+    questType: 0
+    targetID: 8|9|11
+    targetNum: 1|1|1
+    specialAct: 0
+    specialNum: 0
+    isGive: 0
+    limitTime: 0
+    rewardID: 
+    rewardNum: 
+    isSign: 0
+    isMain: 1
+    talkFront: 0
+    talkplot: 0
+    talkExtraPlot: 77|78|79
+    talknoplot: 0
+    istrustCheck: 0
+    timelimit: 0
+  - id: 25
+    npcid: 0
+    title: "\u5BFB\u627E\u7F57\u5170\u4E86\u89E3\u60C5\u51B5"
+    describe: 
+    questLevel: 0
+    questWeight: 0
+    questType: 4
+    targetID: 4
+    targetNum: 1
+    specialAct: 0
+    specialNum: 0
+    isGive: 0
+    limitTime: 0
+    rewardID: 
+    rewardNum: 
+    isSign: 0
+    isMain: 1
+    talkFront: 0
+    talkplot: 80
+    talkExtraPlot: 
+    talknoplot: 0
+    istrustCheck: 0
+    timelimit: 0
+  - id: 26
+    npcid: 0
+    title: "\u8D28\u95EE\u5546\u4EBA"
+    describe: "\u548C\u5C0F\u5546\u4EBA\u5BF9\u8BDD"
+    questLevel: 0
+    questWeight: 0
+    questType: 5
+    targetID: 276
+    targetNum: 1
+    specialAct: 0
+    specialNum: 0
+    isGive: 0
+    limitTime: 0
+    rewardID: 
+    rewardNum: 
+    isSign: 0
+    isMain: 1
+    talkFront: 0
+    talkplot: 82
+    talkExtraPlot: 
+    talknoplot: 0
+    istrustCheck: 0
+    timelimit: 0
+  - id: 27
+    npcid: 5
+    title: "\u5C1D\u8BD5\u5236\u4F5C\u89E3\u836F"
+    describe: "\u5236\u4F5C\u89E3\u836F\u4EA4\u7ED9\u6885\u8299"
+    questLevel: 0
+    questWeight: 0
+    questType: 1
+    targetID: 181
+    targetNum: 1
+    specialAct: 0
+    specialNum: 0
+    isGive: 0
+    limitTime: 0
+    rewardID: 
+    rewardNum: 
+    isSign: 0
+    isMain: 1
+    talkFront: 0
+    talkplot: 83
+    talkExtraPlot: 
+    talknoplot: 0
+    istrustCheck: 0
+    timelimit: 0
+  - id: 28
+    npcid: 0
+    title: "\u5B66\u4E60\u6CD5\u672F"
+    describe: "\u5B66\u4E60\u624B\u672D\u4E2D\u7684\u6CD5\u672F"
+    questLevel: 0
+    questWeight: 0
+    questType: 5
+    targetID: 11
+    targetNum: 1
+    specialAct: 0
+    specialNum: 0
+    isGive: 0
+    limitTime: 0
+    rewardID: 1
+    rewardNum: 5
+    isSign: 0
+    isMain: 0
+    talkFront: 0
+    talkplot: 0
+    talkExtraPlot: 
+    talknoplot: 0
+    istrustCheck: 0
+    timelimit: 0
+  - id: 29
+    npcid: 0
+    title: "\u544A\u8BC9\u6885\u8299\u4F60\u7684\u60F3\u6CD5"
+    describe: 
+    questLevel: 0
+    questWeight: 0
+    questType: 4
+    targetID: 5
+    targetNum: 1
+    specialAct: 0
+    specialNum: 0
+    isGive: 0
+    limitTime: 0
+    rewardID: 
+    rewardNum: 
+    isSign: 0
+    isMain: 1
+    talkFront: 0
+    talkplot: 85
+    talkExtraPlot: 
+    talknoplot: 0
+    istrustCheck: 0
+    timelimit: 0
+  - id: 30
+    npcid: 0
+    title: "\u7F57\u5170\u7684\u5F02\u5E38"
+    describe: "\u7F57\u5170\u6700\u8FD1\u4E0D\u770B\u5E97\u4E86\uFF0C\u53BB\u627E\u627E\u4ED6\u600E\u4E48\u56DE\u4E8B\u3002"
+    questLevel: 0
+    questWeight: 0
+    questType: 5
+    targetID: 4
+    targetNum: 1
+    specialAct: 0
+    specialNum: 0
+    isGive: 0
+    limitTime: 0
+    rewardID: 
+    rewardNum: 
+    isSign: 0
+    isMain: 1
+    talkFront: 0
+    talkplot: 0
+    talkExtraPlot: 
+    talknoplot: 0
+    istrustCheck: 0
+    timelimit: 0
+  - id: 31
+    npcid: 0
+    title: "\u665A\u70B9\u627E\u6885\u8299"
+    describe: "18\u70B9\u540E\u53BB\u9152\u9986\u9886\u9152"
+    questLevel: 0
+    questWeight: 0
+    questType: 4
+    targetID: 5
+    targetNum: 1
+    specialAct: 0
+    specialNum: 0
+    isGive: 0
+    limitTime: 0
+    rewardID: 
+    rewardNum: 
+    isSign: 0
+    isMain: 1
+    talkFront: 0
+    talkplot: 86
+    talkExtraPlot: 
+    talknoplot: 87
+    istrustCheck: 0
+    timelimit: 18
+  - id: 32
+    npcid: 0
+    title: "\u56DE\u53BB\u4F11\u606F"
+    describe: "\u7B2C\u4E8C\u5929\u4EFB\u52A1\u66F4\u65B0"
+    questLevel: 0
+    questWeight: 0
+    questType: 5
+    targetID: 
+    targetNum: 
+    specialAct: 0
+    specialNum: 0
+    isGive: 0
+    limitTime: 0
+    rewardID: 
+    rewardNum: 
+    isSign: 0
+    isMain: 1
+    talkFront: 0
+    talkplot: 0
+    talkExtraPlot: 
+    talknoplot: 0
+    istrustCheck: 0
+    timelimit: 0
+  - id: 33
+    npcid: 0
+    title: "\u5411\u6885\u8299\u8BE2\u95EE\u60C5\u51B5"
+    describe: 
+    questLevel: 0
+    questWeight: 0
+    questType: 4
+    targetID: 5
+    targetNum: 1
+    specialAct: 0
+    specialNum: 0
+    isGive: 0
+    limitTime: 0
+    rewardID: 
+    rewardNum: 
+    isSign: 0
+    isMain: 1
+    talkFront: 0
+    talkplot: 94
+    talkExtraPlot: 
+    talknoplot: 0
+    istrustCheck: 0
+    timelimit: 0
+  - id: 34
+    npcid: 1
+    title: "\u4FEE\u7F2E\u96D5\u50CF\u4EA4\u4ED8\u6750\u6599"
+    describe: 
+    questLevel: 0
+    questWeight: 0
+    questType: 1
+    targetID: 272
+    targetNum: 5
+    specialAct: 0
+    specialNum: 0
+    isGive: 0
+    limitTime: 0
+    rewardID: 
+    rewardNum: 
+    isSign: 0
+    isMain: 1
+    talkFront: 0
+    talkplot: 10
+    talkExtraPlot: 
+    talknoplot: 0
+    istrustCheck: 0
+    timelimit: 0
+  - id: 35
+    npcid: 1
+    title: "\u6E05\u7406\u8346\u68D8"
+    describe: 
+    questLevel: 0
+    questWeight: 0
+    questType: 5
+    targetID: 273
+    targetNum: 1
+    specialAct: 0
+    specialNum: 0
+    isGive: 0
+    limitTime: 0
+    rewardID: 
+    rewardNum: 
+    isSign: 0
+    isMain: 1
+    talkFront: 0
+    talkplot: 10
+    talkExtraPlot: 
+    talknoplot: 0
+    istrustCheck: 0
+    timelimit: 0
+  - id: 36
+    npcid: 1
+    title: "\u7B49\u5F85\u9886\u53D6\u5FBD\u7AE0"
+    describe: "\u4E00\u5929\u540E\u627E\u6751\u957F"
+    questLevel: 0
+    questWeight: 0
+    questType: 5
+    targetID: 275
+    targetNum: 1
+    specialAct: 0
+    specialNum: 0
+    isGive: 0
+    limitTime: 0
+    rewardID: 
+    rewardNum: 
+    isSign: 0
+    isMain: 1
+    talkFront: 0
+    talkplot: 10
+    talkExtraPlot: 
+    talknoplot: 13
+    istrustCheck: 0
+    timelimit: 0
+  - id: 37
+    npcid: 0
+    title: "\u8BE2\u95EE\u60C5\u51B5"
+    describe: "\u8BE2\u95EE\u679C\u56ED\u8001\u5934"
+    questLevel: 0
+    questWeight: 0
+    questType: 4
+    targetID: 10
+    targetNum: 1
+    specialAct: 0
+    specialNum: 0
+    isGive: 0
+    limitTime: 0
+    rewardID: 
+    rewardNum: 
+    isSign: 0
+    isMain: 1
+    talkFront: 0
+    talkplot: 10
+    talkExtraPlot: 
+    talknoplot: 0
+    istrustCheck: 0
+    timelimit: 0
+  - id: 38
+    npcid: 10
+    title: "\u5BFB\u627E\u5931\u7269"
+    describe: "\u4E22\u4E86\u4E1C\u897F"
+    questLevel: 0
+    questWeight: 0
+    questType: 5
+    targetID: 274
+    targetNum: 1
+    specialAct: 0
+    specialNum: 0
+    isGive: 0
+    limitTime: 0
+    rewardID: 
+    rewardNum: 
+    isSign: 0
+    isMain: 1
+    talkFront: 0
+    talkplot: 10
+    talkExtraPlot: 
+    talknoplot: 0
+    istrustCheck: 0
+    timelimit: 0
+  - id: 39
+    npcid: 0
+    title: "\u6C47\u62A5\u635F\u5931"
+    describe: "\u548C\u8001\u5934\u4EA4\u8C08"
+    questLevel: 0
+    questWeight: 0
+    questType: 4
+    targetID: 10
+    targetNum: 1
+    specialAct: 0
+    specialNum: 0
+    isGive: 0
+    limitTime: 0
+    rewardID: 
+    rewardNum: 
+    isSign: 0
+    isMain: 1
+    talkFront: 0
+    talkplot: 10
+    talkExtraPlot: 
+    talknoplot: 0
+    istrustCheck: 0
+    timelimit: 0
+  - id: 40
+    npcid: 0
+    title: "\u4FEE\u590D\u73A9\u5076"
+    describe: "\u627E\u8BFA\u7EF4\u5A1C\u4FEE\u590D"
+    questLevel: 0
+    questWeight: 0
+    questType: 4
+    targetID: 20
+    targetNum: 1
+    specialAct: 0
+    specialNum: 0
+    isGive: 0
+    limitTime: 0
+    rewardID: 
+    rewardNum: 
+    isSign: 0
+    isMain: 1
+    talkFront: 0
+    talkplot: 10
+    talkExtraPlot: 
+    talknoplot: 0
+    istrustCheck: 0
+    timelimit: 0
+  - id: 41
+    npcid: 0
+    title: "\u4EA4\u7ED9\u8482\u5C14\u8FBE"
+    describe: 
+    questLevel: 0
+    questWeight: 0
+    questType: 4
+    targetID: 11
+    targetNum: 1
+    specialAct: 0
+    specialNum: 0
+    isGive: 0
+    limitTime: 0
+    rewardID: 
+    rewardNum: 
+    isSign: 0
+    isMain: 1
+    talkFront: 0
+    talkplot: 10
+    talkExtraPlot: 
+    talknoplot: 0
+    istrustCheck: 0
+    timelimit: 0
+  - id: 42
+    npcid: 0
+    title: "\u89C1\u94C1\u5320"
+    describe: "\u95EE\u9700\u8981\u5565"
+    questLevel: 0
+    questWeight: 0
+    questType: 4
+    targetID: 22
+    targetNum: 1
+    specialAct: 0
+    specialNum: 0
+    isGive: 0
+    limitTime: 0
+    rewardID: 
+    rewardNum: 
+    isSign: 0
+    isMain: 1
+    talkFront: 0
+    talkplot: 10
+    talkExtraPlot: 
+    talknoplot: 0
+    istrustCheck: 0
+    timelimit: 0
+  - id: 43
+    npcid: 22
+    title: "\u6536\u96C6\u6750\u6599"
+    describe: "\u8981\u4FEE\u6865\uFF0C\u4FEE\u5B8C\u7B49\u4E00\u5929"
+    questLevel: 0
+    questWeight: 0
+    questType: 1
+    targetID: 272
+    targetNum: 5
+    specialAct: 0
+    specialNum: 0
+    isGive: 0
+    limitTime: 0
+    rewardID: 
+    rewardNum: 
+    isSign: 0
+    isMain: 1
+    talkFront: 0
+    talkplot: 10
+    talkExtraPlot: 
+    talknoplot: 0
+    istrustCheck: 0
+    timelimit: 0
+  - id: 44
+    npcid: 0
+    title: "\u95EE\u6751\u957F\u6709\u4EC0\u4E48\u59D4\u6258"
+    describe: "\u53C8\u6709\u4E8B\u4E86"
+    questLevel: 0
+    questWeight: 0
+    questType: 4
+    targetID: 1
+    targetNum: 1
+    specialAct: 0
+    specialNum: 0
+    isGive: 0
+    limitTime: 0
+    rewardID: 
+    rewardNum: 
+    isSign: 0
+    isMain: 1
+    talkFront: 0
+    talkplot: 10
+    talkExtraPlot: 
+    talknoplot: 0
+    istrustCheck: 0
+    timelimit: 0
+  - id: 45
+    npcid: 1
+    title: "\u9A71\u8D76\u91CE\u517D"
+    describe: 
+    questLevel: 0
+    questWeight: 0
+    questType: 2
+    targetID: 11
+    targetNum: 4
+    specialAct: 0
+    specialNum: 0
+    isGive: 0
+    limitTime: 0
+    rewardID: 
+    rewardNum: 
+    isSign: 0
+    isMain: 1
+    talkFront: 0
+    talkplot: 10
+    talkExtraPlot: 
+    talknoplot: 0
+    istrustCheck: 0
+    timelimit: 0
+  - id: 46
+    npcid: 22
+    title: "\u6536\u96C6\u5EFA\u7B51\u6750\u6599"
+    describe: "\u730E\u4EBA\u8981\u6765\u4E86"
+    questLevel: 0
+    questWeight: 0
+    questType: 1
+    targetID: 272
+    targetNum: 10
+    specialAct: 0
+    specialNum: 0
+    isGive: 0
+    limitTime: 0
+    rewardID: 
+    rewardNum: 
+    isSign: 0
+    isMain: 1
+    talkFront: 0
+    talkplot: 10
+    talkExtraPlot: 
+    talknoplot: 0
+    istrustCheck: 0
+    timelimit: 0
+  - id: 47
+    npcid: 0
+    title: "\u89C1\u730E\u4EBA"
+    describe: "\u6765\u4E86\u4E24\u5929\u540E\u6709\u4E8B"
+    questLevel: 0
+    questWeight: 0
+    questType: 4
+    targetID: 23
+    targetNum: 1
+    specialAct: 0
+    specialNum: 0
+    isGive: 0
+    limitTime: 0
+    rewardID: 
+    rewardNum: 
+    isSign: 0
+    isMain: 1
+    talkFront: 0
+    talkplot: 10
+    talkExtraPlot: 
+    talknoplot: 0
+    istrustCheck: 0
+    timelimit: 0
+  - id: 48
+    npcid: 23
+    title: "\u4EA4\u4ED8\u836F\u5242"
+    describe: "\u9700\u8981\u6062\u590D"
+    questLevel: 0
+    questWeight: 0
+    questType: 1
+    targetID: 272
+    targetNum: 3
+    specialAct: 0
+    specialNum: 0
+    isGive: 0
+    limitTime: 0
+    rewardID: 
+    rewardNum: 
+    isSign: 0
+    isMain: 1
+    talkFront: 0
+    talkplot: 10
+    talkExtraPlot: 
+    talknoplot: 0
+    istrustCheck: 0
+    timelimit: 0
+  - id: 49
+    npcid: 0
+    title: "\u6751\u5B50\u51FA\u4E8B\u4E86"
+    describe: "\u5165\u4FB5\uFF0C\u53BB\u6751\u5B50\u770B\u770B"
+    questLevel: 0
+    questWeight: 0
+    questType: 5
+    targetID: 
+    targetNum: 
+    specialAct: 0
+    specialNum: 0
+    isGive: 0
+    limitTime: 0
+    rewardID: 
+    rewardNum: 
+    isSign: 0
+    isMain: 1
+    talkFront: 0
+    talkplot: 10
+    talkExtraPlot: 
+    talknoplot: 0
+    istrustCheck: 0
+    timelimit: 0
+  - id: 50
+    npcid: 0
+    title: "\u548C\u730E\u4EBA\u4EA4\u8C08"
+    describe: "\u6253\u5B8C\u627E\u730E\u4EBA"
+    questLevel: 0
+    questWeight: 0
+    questType: 4
+    targetID: 23
+    targetNum: 1
+    specialAct: 0
+    specialNum: 0
+    isGive: 0
+    limitTime: 0
+    rewardID: 
+    rewardNum: 
+    isSign: 0
+    isMain: 1
+    talkFront: 0
+    talkplot: 10
+    talkExtraPlot: 
+    talknoplot: 0
+    istrustCheck: 0
+    timelimit: 0
+  - id: 51
+    npcid: 0
+    title: "\u56DE\u53BB\u4F11\u606F"
+    describe: 
+    questLevel: 0
+    questWeight: 0
+    questType: 5
+    targetID: 
+    targetNum: 
+    specialAct: 0
+    specialNum: 0
+    isGive: 0
+    limitTime: 0
+    rewardID: 
+    rewardNum: 
+    isSign: 0
+    isMain: 1
+    talkFront: 0
+    talkplot: 10
+    talkExtraPlot: 
+    talknoplot: 0
+    istrustCheck: 0
+    timelimit: 0
+  - id: 52
+    npcid: 0
+    title: "\u7B2C\u4E8C\u5929\u89C1\u6751\u957F"
+    describe: 
+    questLevel: 0
+    questWeight: 0
+    questType: 4
+    targetID: 1
+    targetNum: 1
+    specialAct: 0
+    specialNum: 0
+    isGive: 0
+    limitTime: 0
+    rewardID: 
+    rewardNum: 
+    isSign: 0
+    isMain: 1
+    talkFront: 0
+    talkplot: 10
+    talkExtraPlot: 
+    talknoplot: 0
+    istrustCheck: 0
+    timelimit: 0
+  - id: 53
+    npcid: 0
+    title: "\u548C\u6751\u6C11\u4EA4\u8C08\u9001\u836F"
+    describe: 
+    questLevel: 0
+    questWeight: 0
+    questType: 0
+    targetID: 4|6|16|22
+    targetNum: 1|1|1|1
+    specialAct: 0
+    specialNum: 0
+    isGive: 0
+    limitTime: 0
+    rewardID: 
+    rewardNum: 
+    isSign: 0
+    isMain: 1
+    talkFront: 0
+    talkplot: 10
+    talkExtraPlot: 
+    talknoplot: 0
+    istrustCheck: 0
+    timelimit: 0
+  - id: 54
+    npcid: 0
+    title: "\u56DE\u590D\u730E\u4EBA"
+    describe: 
+    questLevel: 0
+    questWeight: 0
+    questType: 4
+    targetID: 23
+    targetNum: 1
+    specialAct: 0
+    specialNum: 0
+    isGive: 0
+    limitTime: 0
+    rewardID: 
+    rewardNum: 
+    isSign: 0
+    isMain: 1
+    talkFront: 0
+    talkplot: 10
+    talkExtraPlot: 
+    talknoplot: 0
+    istrustCheck: 0
+    timelimit: 0
+  - id: 55
+    npcid: 0
+    title: "\u7A7A"
+    describe: 
+    questLevel: 0
+    questWeight: 0
+    questType: 0
+    targetID: 
+    targetNum: 
+    specialAct: 0
+    specialNum: 0
+    isGive: 0
+    limitTime: 0
+    rewardID: 
+    rewardNum: 
+    isSign: 0
+    isMain: 1
+    talkFront: 0
+    talkplot: 10
+    talkExtraPlot: 
+    talknoplot: 0
+    istrustCheck: 0
+    timelimit: 0
+  - id: 56
+    npcid: 1
+    title: "\u4FEE\u7F2E\u96D5\u50CF\u548C\u6751\u957F\u8C08\u8C08"
+    describe: "\u56FA\u5B9Aid\uFF0C\u548C\u6751\u957F\u8C08\u8C08"
+    questLevel: 0
+    questWeight: 0
+    questType: 4
+    targetID: 1
+    targetNum: 1
+    specialAct: 0
+    specialNum: 0
+    isGive: 0
+    limitTime: 0
+    rewardID: 
+    rewardNum: 
+    isSign: 0
+    isMain: 1
+    talkFront: 0
+    talkplot: 10
+    talkExtraPlot: 
+    talknoplot: 0
+    istrustCheck: 0
+    timelimit: 0

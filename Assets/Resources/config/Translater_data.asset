@@ -1,0 +1,42 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5bcc1cc04624af24f928f707df35c222, type: 3}
+  m_Name: Translater_data
+  m_EditorClassIdentifier: 
+  chinese:
+  - "\u9B54\u6CD5\u4E66"
+  - "\u5DE5\u5177"
+  - "\u6D88\u8017\u54C1"
+  - "\u6750\u6599"
+  - "\u98DF\u7269"
+  - "\u6B8B\u5377"
+  - "\u79CD\u5B50"
+  - "\u6C34\u679C"
+  - "\u852C\u83DC"
+  - "\u8089"
+  - "\u6D77\u9C9C"
+  - "\u8C03\u6599"
+  - "\u5176\u4ED6"
+  english:
+  - MagicBook
+  - Tool
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 

@@ -1,0 +1,4 @@
+id,sname,fishRecover,connect
+int,string,float,int
+id,name,恢复力1.2标准,关联
+1,鲤鱼,1.2,1

@@ -1,0 +1,13 @@
+id,sname,hit,flyspeed,flylength,btpye,boomname,bprop,remark
+int,string,int,float,float,int,string,int,string
+id,name,基础伤害,弹道速度,弹道消失距离,子弹类型1定点生效2方向飞行3持续4瞬发结束,爆炸动画,子弹属性,注释
+1,light1,1,16,5,2,,2,测试
+2,icemagic1,5,0,0,1,,1,冰刺
+3,light2,5,0,5,2,,2,雷箭
+4,fireball,4,12,6,2,boom3,0,火球
+5,bullet_e_ice,1,14,8,2,boom4_ice,1,
+6,bullet_e_water,1,10,7,2,boom5_water,3,
+7,bullet_e_rock,2,7,5,2,boom6_rock,4,
+8,light3,1,8.5,12,2,,2,雷鸟
+9,magic_fireL2,5,0,0,1,,0,火环
+10,magic_iceL2,5,18,8,2,boom4_ice,1,冰散弹

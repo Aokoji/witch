@@ -1,0 +1,7 @@
+id,sname,connectAnim,lateplay,checktarget,unuseTip,spendPhy,useType
+int,string,string,float,int,string,int,int
+id,name,使用动画名,动画生效延时（显示,检查标签（使用条件,不可使用提示,消耗体力,使用类型1放置或点位2投掷3自身使用
+1,除虫剂,usesth,0.5,1,没有虫害！,,1
+2,特效除虫剂,usesth,0.5,1,没有虫害！,,1
+3,蘑菇营养剂,usesth,0.5,,,,
+4,干燥粉,usesth,0.5,,,,

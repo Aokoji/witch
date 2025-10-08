@@ -1,0 +1,281 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d45dbcf73c87857418bc12de4d3596e4, type: 3}
+  m_Name: t_Plant_data
+  m_EditorClassIdentifier: 
+  asset:
+  - id: 1
+    sname: "\u79CD\u5B501"
+    icon1: test1
+    icon2: flower2
+    icon3: flower1
+    icon4: flower3
+    growtime1: 2
+    growtime2: 4
+    growtime3: 6
+    needwater: 1
+    finalItem: 6
+    finalNum: 1
+    isWilt: 0
+    iscontinue: 0
+    continueIcon: 
+    wetNeed: 0
+    wetNeed2: 0
+    nutCost: 0
+    wetCost: 0
+  - id: 2
+    sname: "\u79CD\u5B501"
+    icon1: test1
+    icon2: flower2
+    icon3: flower1
+    icon4: flower3
+    growtime1: 1
+    growtime2: 2
+    growtime3: 3
+    needwater: 1
+    finalItem: 32
+    finalNum: 1
+    isWilt: 0
+    iscontinue: 0
+    continueIcon: 
+    wetNeed: 0
+    wetNeed2: 0
+    nutCost: 0
+    wetCost: 0
+  - id: 3
+    sname: "\u79CD\u5B501"
+    icon1: test1
+    icon2: flower2
+    icon3: flower1
+    icon4: flower3
+    growtime1: 2
+    growtime2: 4
+    growtime3: 6
+    needwater: 1
+    finalItem: 6
+    finalNum: 1
+    isWilt: 0
+    iscontinue: 0
+    continueIcon: 
+    wetNeed: 0
+    wetNeed2: 0
+    nutCost: 0
+    wetCost: 0
+  - id: 253
+    sname: "\u6D4B\u8BD5\u8611\u83C7"
+    icon1: test1
+    icon2: 
+    icon3: 
+    icon4: 
+    growtime1: 2
+    growtime2: 0
+    growtime3: 0
+    needwater: 0
+    finalItem: 81
+    finalNum: 0
+    isWilt: 0
+    iscontinue: 0
+    continueIcon: 
+    wetNeed: 35
+    wetNeed2: 65
+    nutCost: 5
+    wetCost: 20
+  - id: 42
+    sname: "\u5377\u5FC3\u83DC\u79CD\u5B50"
+    icon1: plant_seed1
+    icon2: plant_ya1
+    icon3: plant_baicai1
+    icon4: plant_baicai2
+    growtime1: 1
+    growtime2: 2
+    growtime3: 3
+    needwater: 1
+    finalItem: 32
+    finalNum: 1
+    isWilt: 0
+    iscontinue: 0
+    continueIcon: 
+    wetNeed: 0
+    wetNeed2: 0
+    nutCost: 0
+    wetCost: 0
+  - id: 43
+    sname: "\u841D\u535C\u79CD\u5B50"
+    icon1: plant_seed2
+    icon2: plant_ya2
+    icon3: plant_luobo1
+    icon4: plant_luobo2
+    growtime1: 1
+    growtime2: 2
+    growtime3: 3
+    needwater: 1
+    finalItem: 33
+    finalNum: 1
+    isWilt: 0
+    iscontinue: 0
+    continueIcon: 
+    wetNeed: 0
+    wetNeed2: 0
+    nutCost: 0
+    wetCost: 0
+  - id: 44
+    sname: "\u8C4C\u8C46\u79CD\u5B50"
+    icon1: plant_seed1
+    icon2: plant_ya2
+    icon3: plant_wandou1
+    icon4: plant_wandou2
+    growtime1: 1
+    growtime2: 2
+    growtime3: 3
+    needwater: 1
+    finalItem: 34
+    finalNum: 1
+    isWilt: 0
+    iscontinue: 1
+    continueIcon: plant_wandou3
+    wetNeed: 0
+    wetNeed2: 0
+    nutCost: 0
+    wetCost: 0
+  - id: 45
+    sname: "\u756A\u8304\u79CD\u5B50"
+    icon1: plant_seed1
+    icon2: plant_ya2
+    icon3: plant_fanqie1
+    icon4: plant_fanqie2
+    growtime1: 1
+    growtime2: 2
+    growtime3: 3
+    needwater: 1
+    finalItem: 35
+    finalNum: 1
+    isWilt: 0
+    iscontinue: 1
+    continueIcon: plant_fanqie3
+    wetNeed: 0
+    wetNeed2: 0
+    nutCost: 0
+    wetCost: 0
+  - id: 46
+    sname: "\u571F\u8C46\u79CD\u5B50"
+    icon1: plant_seed2
+    icon2: plant_ya1
+    icon3: plant_tudou1
+    icon4: plant_tudou2
+    growtime1: 1
+    growtime2: 2
+    growtime3: 3
+    needwater: 1
+    finalItem: 36
+    finalNum: 1
+    isWilt: 0
+    iscontinue: 0
+    continueIcon: 
+    wetNeed: 0
+    wetNeed2: 0
+    nutCost: 0
+    wetCost: 0
+  - id: 47
+    sname: "\u7389\u7C73\u79CD\u5B50"
+    icon1: plant_seed1
+    icon2: plant_ya1
+    icon3: plant_yumi1
+    icon4: plant_yumi2
+    growtime1: 1
+    growtime2: 2
+    growtime3: 3
+    needwater: 1
+    finalItem: 37
+    finalNum: 1
+    isWilt: 0
+    iscontinue: 1
+    continueIcon: plant_yumi3
+    wetNeed: 0
+    wetNeed2: 0
+    nutCost: 0
+    wetCost: 0
+  - id: 48
+    sname: "\u8FA3\u6912\u79CD\u5B50"
+    icon1: plant_seed1
+    icon2: plant_ya2
+    icon3: plant_lajiao1
+    icon4: plant_lajiao2
+    growtime1: 1
+    growtime2: 2
+    growtime3: 3
+    needwater: 1
+    finalItem: 38
+    finalNum: 1
+    isWilt: 0
+    iscontinue: 1
+    continueIcon: plant_lajiao3
+    wetNeed: 0
+    wetNeed2: 0
+    nutCost: 0
+    wetCost: 0
+  - id: 49
+    sname: "\u5357\u74DC\u79CD\u5B50"
+    icon1: plant_seed2
+    icon2: plant_ya1
+    icon3: plant_nangua1
+    icon4: plant_nangua2
+    growtime1: 1
+    growtime2: 2
+    growtime3: 3
+    needwater: 1
+    finalItem: 39
+    finalNum: 1
+    isWilt: 0
+    iscontinue: 0
+    continueIcon: 
+    wetNeed: 0
+    wetNeed2: 0
+    nutCost: 0
+    wetCost: 0
+  - id: 50
+    sname: "\u5C0F\u9EA6\u79CD\u5B50"
+    icon1: plant_seed1
+    icon2: plant_ya2
+    icon3: plant_xiaomai1
+    icon4: plant_xiaomai2
+    growtime1: 1
+    growtime2: 2
+    growtime3: 3
+    needwater: 1
+    finalItem: 40
+    finalNum: 1
+    isWilt: 0
+    iscontinue: 0
+    continueIcon: 
+    wetNeed: 0
+    wetNeed2: 0
+    nutCost: 0
+    wetCost: 0
+  - id: 51
+    sname: "\u51AC\u53C2\u79CD\u5B50"
+    icon1: plant_seed2
+    icon2: plant_ya3
+    icon3: plant_dongshen1
+    icon4: plant_dongshen2
+    growtime1: 1
+    growtime2: 2
+    growtime3: 3
+    needwater: 1
+    finalItem: 41
+    finalNum: 1
+    isWilt: 0
+    iscontinue: 0
+    continueIcon: 
+    wetNeed: 0
+    wetNeed2: 0
+    nutCost: 0
+    wetCost: 0

@@ -1,0 +1,105 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3e7b1f39e182bff40b138b83a134546b, type: 3}
+  m_Name: t_Bullet_data
+  m_EditorClassIdentifier: 
+  asset:
+  - id: 1
+    sname: light1
+    hit: 1
+    flyspeed: 16
+    flylength: 5
+    btpye: 2
+    boomname: 
+    bprop: 2
+    remark: "\u6D4B\u8BD5"
+  - id: 2
+    sname: icemagic1
+    hit: 5
+    flyspeed: 0
+    flylength: 0
+    btpye: 1
+    boomname: 
+    bprop: 1
+    remark: "\u51B0\u523A"
+  - id: 3
+    sname: light2
+    hit: 5
+    flyspeed: 0
+    flylength: 5
+    btpye: 2
+    boomname: 
+    bprop: 2
+    remark: "\u96F7\u7BAD"
+  - id: 4
+    sname: fireball
+    hit: 4
+    flyspeed: 12
+    flylength: 6
+    btpye: 2
+    boomname: boom3
+    bprop: 0
+    remark: "\u706B\u7403"
+  - id: 5
+    sname: bullet_e_ice
+    hit: 1
+    flyspeed: 14
+    flylength: 8
+    btpye: 2
+    boomname: boom4_ice
+    bprop: 1
+    remark: 
+  - id: 6
+    sname: bullet_e_water
+    hit: 1
+    flyspeed: 10
+    flylength: 7
+    btpye: 2
+    boomname: boom5_water
+    bprop: 3
+    remark: 
+  - id: 7
+    sname: bullet_e_rock
+    hit: 2
+    flyspeed: 7
+    flylength: 5
+    btpye: 2
+    boomname: boom6_rock
+    bprop: 4
+    remark: 
+  - id: 8
+    sname: light3
+    hit: 1
+    flyspeed: 8.5
+    flylength: 12
+    btpye: 2
+    boomname: 
+    bprop: 2
+    remark: "\u96F7\u9E1F"
+  - id: 9
+    sname: magic_fireL2
+    hit: 5
+    flyspeed: 0
+    flylength: 0
+    btpye: 1
+    boomname: 
+    bprop: 0
+    remark: "\u706B\u73AF"
+  - id: 10
+    sname: magic_iceL2
+    hit: 5
+    flyspeed: 18
+    flylength: 8
+    btpye: 2
+    boomname: boom4_ice
+    bprop: 1
+    remark: "\u51B0\u6563\u5F39"

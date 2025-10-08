@@ -1,0 +1,5 @@
+id,sname,idone,idtwo,idthree,compatible,cost,fire,connectid
+int,string,int,int,int,int,int,int,int
+id,name,1号id,2号id,3号id,兼容类,目标价值,火候,关联item表id
+1,普通的杂烩,15,0,0,0,100,1,34
+2,烤鱼,32,33,0,0,0,1,42

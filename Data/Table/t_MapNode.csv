@@ -1,0 +1,8 @@
+id,sname,icon,stype,nodename
+int,string,string,int,string
+id,name,图标,类型(1主图2辅图,node名
+1,耕地,road2,1,M_PlantNode
+2,种子地1,seed1,2,M_PlantNode
+3,湿土地,road3,1,M_PlantNode
+4,枯萎植物,plant0,2,M_PlantNode
+5,挖的土坑,road3,1,M_RoadNode

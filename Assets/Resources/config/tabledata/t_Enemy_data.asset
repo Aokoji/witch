@@ -1,0 +1,219 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 39635d01f863bcc40aed7d667bb89093, type: 3}
+  m_Name: t_Enemy_data
+  m_EditorClassIdentifier: 
+  asset:
+  - id: 1
+    sname: "\u53F2\u83B1\u59C6"
+    isquest: 0
+    resname: e_slime_g
+    animname: slime
+    entype: 1
+    acttype: 1
+    attackType: 0
+    checkL: 8
+    foundL: 8
+    looseL: 10
+    atklong: 2
+    atkL: 3
+    atkS: 0
+    movespeed: 5
+    attacknum: 2
+    hp: 20
+  - id: 2
+    sname: "\u4E1B\u6797\u86C7"
+    isquest: 0
+    resname: e_snake
+    animname: slime
+    entype: 1
+    acttype: 1
+    attackType: 1
+    checkL: 8
+    foundL: 8
+    looseL: 10
+    atklong: 0
+    atkL: 2
+    atkS: 3
+    movespeed: 6
+    attacknum: 3
+    hp: 18
+  - id: 3
+    sname: "\u8611\u83C7\u602A\u5C04\u624B"
+    isquest: 0
+    resname: e_shooter
+    animname: slime
+    entype: 1
+    acttype: 3
+    attackType: 2
+    checkL: 8
+    foundL: 5
+    looseL: 10
+    atklong: 5
+    atkL: 0
+    atkS: 2
+    movespeed: 3
+    attacknum: 2
+    hp: 15
+  - id: 4
+    sname: "\u8611\u83C7\u602A"
+    isquest: 0
+    resname: e_mushroom
+    animname: mush
+    entype: 1
+    acttype: 1
+    attackType: 1
+    checkL: 7
+    foundL: 7
+    looseL: 9
+    atklong: 0
+    atkL: 5
+    atkS: 0
+    movespeed: 3
+    attacknum: 2
+    hp: 28
+  - id: 5
+    sname: "\u5165\u4FB5\u7684\u8611\u83C7\u602A"
+    isquest: 1
+    resname: e_mushroom
+    animname: slime
+    entype: 1
+    acttype: 1
+    attackType: 1
+    checkL: 7
+    foundL: 7
+    looseL: 9
+    atklong: 0
+    atkL: 5
+    atkS: 0
+    movespeed: 3
+    attacknum: 2
+    hp: 28
+  - id: 6
+    sname: "\u4E1B\u6797\u86C7"
+    isquest: 0
+    resname: e_snake
+    animname: snake
+    entype: 1
+    acttype: 1
+    attackType: 0
+    checkL: 7.5
+    foundL: 7.5
+    looseL: 10
+    atklong: 3
+    atkL: 0
+    atkS: 0
+    movespeed: 5
+    attacknum: 5
+    hp: 18
+  - id: 7
+    sname: "\u5C0F\u6811\u5996"
+    isquest: 0
+    resname: e_shu
+    animname: shu
+    entype: 1
+    acttype: 1
+    attackType: 0
+    checkL: 6
+    foundL: 6
+    looseL: 8
+    atklong: 3
+    atkL: 0
+    atkS: 0
+    movespeed: 4
+    attacknum: 2
+    hp: 12
+  - id: 8
+    sname: "\u6E56\u7075"
+    isquest: 0
+    resname: e_huling
+    animname: ling
+    entype: 1
+    acttype: 2
+    attackType: 2
+    checkL: 6
+    foundL: 4
+    looseL: 8
+    atklong: 6
+    atkL: 0
+    atkS: 0
+    movespeed: 4
+    attacknum: 2
+    hp: 35
+  - id: 9
+    sname: "\u6C34\u5143\u7D20"
+    isquest: 0
+    resname: e_shui
+    animname: shui
+    entype: 1
+    acttype: 2
+    attackType: 2
+    checkL: 7
+    foundL: 4
+    looseL: 8
+    atklong: 6
+    atkL: 0
+    atkS: 0
+    movespeed: 5
+    attacknum: 2
+    hp: 30
+  - id: 10
+    sname: "\u5C0F\u77F3\u602A"
+    isquest: 0
+    resname: e_rock
+    animname: rock
+    entype: 1
+    acttype: 1
+    attackType: 0
+    checkL: 6
+    foundL: 4
+    looseL: 8
+    atklong: 5
+    atkL: 0
+    atkS: 0
+    movespeed: 3
+    attacknum: 3
+    hp: 40
+  - id: 11
+    sname: "\u4E1B\u6797\u72FC"
+    isquest: 0
+    resname: 
+    animname: 
+    entype: 0
+    acttype: 0
+    attackType: 0
+    checkL: 0
+    foundL: 0
+    looseL: 0
+    atklong: 0
+    atkL: 0
+    atkS: 0
+    movespeed: 0
+    attacknum: 0
+    hp: 0
+  - id: 12
+    sname: "\u91CE\u732A"
+    isquest: 0
+    resname: 
+    animname: 
+    entype: 0
+    acttype: 0
+    attackType: 0
+    checkL: 0
+    foundL: 0
+    looseL: 0
+    atklong: 0
+    atkL: 0
+    atkS: 0
+    movespeed: 0
+    attacknum: 0
+    hp: 0

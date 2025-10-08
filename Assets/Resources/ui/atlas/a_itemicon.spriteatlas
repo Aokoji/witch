@@ -1,0 +1,261 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!687078895 &4343727234628468602
+SpriteAtlas:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: a_itemicon
+  m_EditorData:
+    serializedVersion: 2
+    textureSettings:
+      serializedVersion: 2
+      anisoLevel: 1
+      compressionQuality: 50
+      maxTextureSize: 2048
+      textureCompression: 0
+      filterMode: 1
+      generateMipMaps: 0
+      readable: 0
+      crunchedCompression: 0
+      sRGB: 1
+    platformSettings: []
+    packingSettings:
+      serializedVersion: 2
+      padding: 4
+      blockOffset: 1
+      allowAlphaSplitting: 0
+      enableRotation: 1
+      enableTightPacking: 1
+      enableAlphaDilation: 0
+    secondaryTextureSettings: {}
+    variantMultiplier: 1
+    packables:
+    - {fileID: 102900000, guid: 339e87ca8d151ff4385bbd67f8f2656c, type: 3}
+    bindAsDefault: 1
+    isAtlasV2: 0
+    cachedData: {fileID: 0}
+    packedSpriteRenderDataKeys:
+    - 5ae315403b30ee648bf39d0e8a5367d3: 21300000
+    - 5912f8b0c79d64a43a2dc6397cf4eabe: 21300000
+    - ce8f9d71145eb9d479f463b3998e4a8f: 21300000
+    - 58f5e281b0384e54da71578d1baaf18f: 21300000
+    - 0bf727a11f1a3094883ef54914fdf610: 21300000
+    - fb894cc128a6e214ebb308e76dc2d495: 21300000
+    - c876bdc19fcabb94c887ab2dccaf3d20: 21300000
+    - 9a9979427f6d6e44f97c6ec162aff9a9: 21300000
+    - e4960b426b856f246b6379fa214eefb5: 21300000
+    - cf7d228218eabcc439bf6094f83eddca: 21300000
+    - 4d09c9828dca65d4b84ff81ef3a30fcd: 21300000
+    - 223400b20e1353843838b05019c680ae: 21300000
+    - 3e4a53b225b49de4e95e98a062298ba6: 21300000
+    - 4e694ef21b5f15c4595e7d23457d9d46: 21300000
+    - 4622586346a2f4d47b340552574f1610: 21300000
+    - 06939a738d412f64e9f746adca316581: 21300000
+    - e2ae0b93f393008488ef32298f8571d7: 21300000
+    - a3d33f93037cdd5448387bc36562555d: 21300000
+    - 27bb98a398ad8de43a0a616dfd415a7f: 21300000
+    - 4d3ccac37ff3e1a4a86320c977171348: 21300000
+    - f3ca34e3bf8ea684fa37143336475030: 21300000
+    - fdd13114178f66946a45804130af71cb: 21300000
+    - d27a7214d21360e4db3b9df3888fb45a: 21300000
+    - bae3a0444fae1514dbe163474250985c: 21300000
+    - a96239449b13bee4d8d204a856e2a4f3: 21300000
+    - 92957c94960b2f744814cd28e812cf80: 21300000
+    - 217117f4073c1ea46bfae0aef6e3e74d: 21300000
+    - 9ae1436526c97c1479d24bfbb8c72037: 21300000
+    - 68ca408509ad58042880ca9d936374e2: 21300000
+    - 6934a6a5a6397e445ae07182ed1234e3: 21300000
+    - 643a2aa542a838344841593b8cd444b7: 21300000
+    - a609d0b554faee54794766756a2b6281: 21300000
+    - 89ef0ce5aaf0cbd4e80ec9cb83b4b714: 21300000
+    - b8f21a669940fa640931a041951aefe0: 21300000
+    - 13975976a06c6d949bac3f4aee7b00b4: 21300000
+    - e5e6f6965b93f9a4395c1947014809b7: 21300000
+    - 946d5c575c02a8246a5b8e269e2efb5a: 21300000
+    - 75042a7738287544382e38a575bb7a68: 21300000
+    - 6e1368975d5e30b4a8fb9cc01b046455: 21300000
+    - ee2d9ba7a67990941a3f05d1609ad036: 21300000
+    - b472cdc70bf24a548b7fda9f801382e7: 21300000
+    - 3d3d6558c7a6bd648a0296470832c576: 21300000
+    - 7ff4cf58fd347094a8b9915962409d5d: 21300000
+    - 090387e815304134b98b7cc2be4d1503: 21300000
+    - 7de6892957d78294f957190e52e60de7: 21300000
+    - 38d62c39554ed4a4e8d80390c346ca1c: 21300000
+    - 1ebfae392bcfa0f42952de9d81f80211: 21300000
+    - aca39b59f2bc99d48882f883009a3aee: 21300000
+    - d97b3969fed5ca5458416343e7f30a32: 21300000
+    - a3291aa93ecb12a45884e36919fa00eb: 21300000
+    - 12834a0aa6fe5b04f94ca5284735d22c: 21300000
+    - 50481b4a590c6054a80487df2138afc2: 21300000
+    - d145346ab46e22344891e4461eaef05a: 21300000
+    - ec23b77a1bf07504e971e48e83cbacd4: 21300000
+    - bf47d8ea1ff8b0b489bc2856f2d417db: 21300000
+    - effaf41bb6c674c49a031af65ba533bc: 21300000
+    - 4376b48b130b97f44b4251f0cbb6472e: 21300000
+    - ebbcbe9b662e7664f985b99185e050d9: 21300000
+    - f6bfa1abe6624224d8f2b57ebda679f5: 21300000
+    - ecda13fb5c1cad04b833e8c4383cc188: 21300000
+    - 65f3c50ced5dcd74fb01833656428777: 21300000
+    - cbb7a7ec1bb6df5429b9f21ad6172dc8: 21300000
+    - 3181621de1ad3dc409b0d211e4a56edf: 21300000
+    - 456e5a1d06eed2b4c910fc5b66210a3a: 21300000
+    - 8351442db3f5f11488de4c300b75bceb: 21300000
+    - ce5e682d3befa9846990010d57c41dc8: 21300000
+    - 2e23606d5ad4d07478615c1710299e43: 21300000
+    - c111261ea5d101e49a7ab59ce7128de5: 21300000
+    - ff73b92ee6d65c74bb7e3f58dd008bc0: 21300000
+    - 6cb3d53e6b59bb74aae02a6d157c33bd: 21300000
+    - ed54560ffcec0674995401e0b40baecf: 21300000
+    - 7228c19fd9763db4b85d0588d422ee45: 21300000
+  m_MasterAtlas: {fileID: 0}
+  m_PackedSprites:
+  - {fileID: 21300000, guid: 5ae315403b30ee648bf39d0e8a5367d3, type: 3}
+  - {fileID: 21300000, guid: 5912f8b0c79d64a43a2dc6397cf4eabe, type: 3}
+  - {fileID: 21300000, guid: ce8f9d71145eb9d479f463b3998e4a8f, type: 3}
+  - {fileID: 21300000, guid: 58f5e281b0384e54da71578d1baaf18f, type: 3}
+  - {fileID: 21300000, guid: 0bf727a11f1a3094883ef54914fdf610, type: 3}
+  - {fileID: 21300000, guid: fb894cc128a6e214ebb308e76dc2d495, type: 3}
+  - {fileID: 21300000, guid: c876bdc19fcabb94c887ab2dccaf3d20, type: 3}
+  - {fileID: 21300000, guid: 9a9979427f6d6e44f97c6ec162aff9a9, type: 3}
+  - {fileID: 21300000, guid: e4960b426b856f246b6379fa214eefb5, type: 3}
+  - {fileID: 21300000, guid: cf7d228218eabcc439bf6094f83eddca, type: 3}
+  - {fileID: 21300000, guid: 4d09c9828dca65d4b84ff81ef3a30fcd, type: 3}
+  - {fileID: 21300000, guid: 223400b20e1353843838b05019c680ae, type: 3}
+  - {fileID: 21300000, guid: 3e4a53b225b49de4e95e98a062298ba6, type: 3}
+  - {fileID: 21300000, guid: 4e694ef21b5f15c4595e7d23457d9d46, type: 3}
+  - {fileID: 21300000, guid: 4622586346a2f4d47b340552574f1610, type: 3}
+  - {fileID: 21300000, guid: 06939a738d412f64e9f746adca316581, type: 3}
+  - {fileID: 21300000, guid: e2ae0b93f393008488ef32298f8571d7, type: 3}
+  - {fileID: 21300000, guid: a3d33f93037cdd5448387bc36562555d, type: 3}
+  - {fileID: 21300000, guid: 27bb98a398ad8de43a0a616dfd415a7f, type: 3}
+  - {fileID: 21300000, guid: 4d3ccac37ff3e1a4a86320c977171348, type: 3}
+  - {fileID: 21300000, guid: f3ca34e3bf8ea684fa37143336475030, type: 3}
+  - {fileID: 21300000, guid: fdd13114178f66946a45804130af71cb, type: 3}
+  - {fileID: 21300000, guid: d27a7214d21360e4db3b9df3888fb45a, type: 3}
+  - {fileID: 21300000, guid: bae3a0444fae1514dbe163474250985c, type: 3}
+  - {fileID: 21300000, guid: a96239449b13bee4d8d204a856e2a4f3, type: 3}
+  - {fileID: 21300000, guid: 92957c94960b2f744814cd28e812cf80, type: 3}
+  - {fileID: 21300000, guid: 217117f4073c1ea46bfae0aef6e3e74d, type: 3}
+  - {fileID: 21300000, guid: 9ae1436526c97c1479d24bfbb8c72037, type: 3}
+  - {fileID: 21300000, guid: 68ca408509ad58042880ca9d936374e2, type: 3}
+  - {fileID: 21300000, guid: 6934a6a5a6397e445ae07182ed1234e3, type: 3}
+  - {fileID: 21300000, guid: 643a2aa542a838344841593b8cd444b7, type: 3}
+  - {fileID: 21300000, guid: a609d0b554faee54794766756a2b6281, type: 3}
+  - {fileID: 21300000, guid: 89ef0ce5aaf0cbd4e80ec9cb83b4b714, type: 3}
+  - {fileID: 21300000, guid: b8f21a669940fa640931a041951aefe0, type: 3}
+  - {fileID: 21300000, guid: 13975976a06c6d949bac3f4aee7b00b4, type: 3}
+  - {fileID: 21300000, guid: e5e6f6965b93f9a4395c1947014809b7, type: 3}
+  - {fileID: 21300000, guid: 946d5c575c02a8246a5b8e269e2efb5a, type: 3}
+  - {fileID: 21300000, guid: 75042a7738287544382e38a575bb7a68, type: 3}
+  - {fileID: 21300000, guid: 6e1368975d5e30b4a8fb9cc01b046455, type: 3}
+  - {fileID: 21300000, guid: ee2d9ba7a67990941a3f05d1609ad036, type: 3}
+  - {fileID: 21300000, guid: b472cdc70bf24a548b7fda9f801382e7, type: 3}
+  - {fileID: 21300000, guid: 3d3d6558c7a6bd648a0296470832c576, type: 3}
+  - {fileID: 21300000, guid: 7ff4cf58fd347094a8b9915962409d5d, type: 3}
+  - {fileID: 21300000, guid: 090387e815304134b98b7cc2be4d1503, type: 3}
+  - {fileID: 21300000, guid: 7de6892957d78294f957190e52e60de7, type: 3}
+  - {fileID: 21300000, guid: 38d62c39554ed4a4e8d80390c346ca1c, type: 3}
+  - {fileID: 21300000, guid: 1ebfae392bcfa0f42952de9d81f80211, type: 3}
+  - {fileID: 21300000, guid: aca39b59f2bc99d48882f883009a3aee, type: 3}
+  - {fileID: 21300000, guid: d97b3969fed5ca5458416343e7f30a32, type: 3}
+  - {fileID: 21300000, guid: a3291aa93ecb12a45884e36919fa00eb, type: 3}
+  - {fileID: 21300000, guid: 12834a0aa6fe5b04f94ca5284735d22c, type: 3}
+  - {fileID: 21300000, guid: 50481b4a590c6054a80487df2138afc2, type: 3}
+  - {fileID: 21300000, guid: d145346ab46e22344891e4461eaef05a, type: 3}
+  - {fileID: 21300000, guid: ec23b77a1bf07504e971e48e83cbacd4, type: 3}
+  - {fileID: 21300000, guid: bf47d8ea1ff8b0b489bc2856f2d417db, type: 3}
+  - {fileID: 21300000, guid: effaf41bb6c674c49a031af65ba533bc, type: 3}
+  - {fileID: 21300000, guid: 4376b48b130b97f44b4251f0cbb6472e, type: 3}
+  - {fileID: 21300000, guid: ebbcbe9b662e7664f985b99185e050d9, type: 3}
+  - {fileID: 21300000, guid: f6bfa1abe6624224d8f2b57ebda679f5, type: 3}
+  - {fileID: 21300000, guid: ecda13fb5c1cad04b833e8c4383cc188, type: 3}
+  - {fileID: 21300000, guid: 65f3c50ced5dcd74fb01833656428777, type: 3}
+  - {fileID: 21300000, guid: cbb7a7ec1bb6df5429b9f21ad6172dc8, type: 3}
+  - {fileID: 21300000, guid: 3181621de1ad3dc409b0d211e4a56edf, type: 3}
+  - {fileID: 21300000, guid: 456e5a1d06eed2b4c910fc5b66210a3a, type: 3}
+  - {fileID: 21300000, guid: 8351442db3f5f11488de4c300b75bceb, type: 3}
+  - {fileID: 21300000, guid: ce5e682d3befa9846990010d57c41dc8, type: 3}
+  - {fileID: 21300000, guid: 2e23606d5ad4d07478615c1710299e43, type: 3}
+  - {fileID: 21300000, guid: c111261ea5d101e49a7ab59ce7128de5, type: 3}
+  - {fileID: 21300000, guid: ff73b92ee6d65c74bb7e3f58dd008bc0, type: 3}
+  - {fileID: 21300000, guid: 6cb3d53e6b59bb74aae02a6d157c33bd, type: 3}
+  - {fileID: 21300000, guid: ed54560ffcec0674995401e0b40baecf, type: 3}
+  - {fileID: 21300000, guid: 7228c19fd9763db4b85d0588d422ee45, type: 3}
+  m_PackedSpriteNamesToIndex:
+  - plant_fanqie2
+  - popoTag_happy
+  - plant_dongshen2
+  - coin
+  - plant_seed2
+  - flower4
+  - questSign2
+  - plant_fanqie3
+  - plant_yumi2
+  - hp1
+  - plant_lajiao2
+  - flower2
+  - plant_seed1
+  - popoTag_mad
+  - flower1
+  - eat1
+  - test2
+  - plant_yumi3
+  - plant_tudou1
+  - plant0
+  - plant_luobo1
+  - road3
+  - zhongzi1
+  - plant_baicai2
+  - plant_dongshen1
+  - ring
+  - mp1
+  - questSign0
+  - popoTag_atk
+  - neck
+  - plant_lajiao1
+  - plant_ya2
+  - plant_yumi1
+  - popoTag_like
+  - chutou1
+  - tree3
+  - plant_wandou1
+  - maprehole
+  - plant_fanqie1
+  - tree5
+  - plant_ya1
+  - plant_wandou3
+  - road2
+  - cao9
+  - plant_nangua2
+  - plant_xiaomai2
+  - tree4
+  - popoTag_cry
+  - flower5
+  - plant_lajiao3
+  - popoTag_sad
+  - popoTag_muxi
+  - test3
+  - cao8
+  - testpic
+  - popoTag_jing
+  - tree1
+  - wang1
+  - plant_ya3
+  - test1
+  - flower3
+  - plant_nangua1
+  - seed1
+  - plant_tudou2
+  - questSign1
+  - maphole
+  - tree2
+  - plant_xiaomai1
+  - plant_baicai1
+  - plant_luobo2
+  - shuihu1
+  - plant_wandou2
+  m_RenderDataMap: {}
+  m_Tag: a_itemicon
+  m_IsVariant: 0

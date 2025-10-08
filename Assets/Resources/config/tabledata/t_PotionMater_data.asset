@@ -1,0 +1,145 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 409e4892746da0f4bb4079ad11bbded6, type: 3}
+  m_Name: t_PotionMater_data
+  m_EditorClassIdentifier: 
+  asset:
+  - id: 75
+    sname: "\u02B7\uFFFD\uFFFD\u0137\uFFFD\u1FA7"
+    prop1: -10
+    prop2: 0
+    prop3: 0
+    prop4: 0
+    prophundun: 0
+    stability: 5
+    stabAffect: -0.02
+    tempPower: -5
+    tempChangeGap: -0.2
+    tempChangeTime: 10
+    tempChangeAlways: -0.01
+  - id: 76
+    sname: "\uFFFD\uFFFD\uFFFD\uFFFD\uFFFD\uFFFD"
+    prop1: 0
+    prop2: -10
+    prop3: 0
+    prop4: 0
+    prophundun: 0
+    stability: 10
+    stabAffect: -0.02
+    tempPower: -2
+    tempChangeGap: -0.2
+    tempChangeTime: 10
+    tempChangeAlways: -0.01
+  - id: 77
+    sname: "\uFFFD\u07F5\uFFFD"
+    prop1: 0
+    prop2: -15
+    prop3: 0
+    prop4: 0
+    prophundun: 0
+    stability: 10
+    stabAffect: -0.02
+    tempPower: -5
+    tempChangeGap: -0.2
+    tempChangeTime: 10
+    tempChangeAlways: -0.01
+  - id: 78
+    sname: "\uFFFD\uFFFD\uFFFD\uFFFD"
+    prop1: 0
+    prop2: 0
+    prop3: 12
+    prop4: 0
+    prophundun: 0
+    stability: 10
+    stabAffect: -0.02
+    tempPower: 0
+    tempChangeGap: -0.2
+    tempChangeTime: 10
+    tempChangeAlways: -0.01
+  - id: 79
+    sname: "\uFFFD\u0479\uFFFD\u04E2"
+    prop1: 0
+    prop2: 8
+    prop3: 0
+    prop4: 0
+    prophundun: 0
+    stability: 10
+    stabAffect: -0.02
+    tempPower: 0
+    tempChangeGap: -0.2
+    tempChangeTime: 10
+    tempChangeAlways: -0.01
+  - id: 80
+    sname: "\uFFFD\uFFFD\uFFFD\uFFFD"
+    prop1: 0
+    prop2: 15
+    prop3: 0
+    prop4: 0
+    prophundun: 0
+    stability: 10
+    stabAffect: -0.02
+    tempPower: -2
+    tempChangeGap: -0.2
+    tempChangeTime: 10
+    tempChangeAlways: -0.01
+  - id: 81
+    sname: "\u0421\u0261\uFFFD\uFFFD"
+    prop1: -5
+    prop2: 5
+    prop3: 0
+    prop4: 0
+    prophundun: 0
+    stability: 10
+    stabAffect: -0.02
+    tempPower: -5
+    tempChangeGap: -0.2
+    tempChangeTime: 10
+    tempChangeAlways: -0.01
+  - id: 82
+    sname: "\u04B0\uFFFD\uFFFD\u05A5"
+    prop1: 0
+    prop2: 8
+    prop3: -5
+    prop4: 0
+    prophundun: 0
+    stability: 10
+    stabAffect: -0.02
+    tempPower: -5
+    tempChangeGap: -0.2
+    tempChangeTime: 10
+    tempChangeAlways: -0.01
+  - id: 185
+    sname: "\u07A7\u04B6"
+    prop1: 0
+    prop2: 10
+    prop3: 5
+    prop4: 0
+    prophundun: 0
+    stability: 10
+    stabAffect: -0.02
+    tempPower: -10
+    tempChangeGap: -0.2
+    tempChangeTime: 10
+    tempChangeAlways: -0.01
+  - id: 186
+    sname: "\u027D\uFFFD\uFFFD\uFFFD"
+    prop1: 0
+    prop2: 0
+    prop3: 10
+    prop4: -5
+    prophundun: 0
+    stability: 10
+    stabAffect: -0.02
+    tempPower: -20
+    tempChangeGap: -0.2
+    tempChangeTime: 10
+    tempChangeAlways: -0.01

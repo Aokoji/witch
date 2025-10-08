@@ -1,0 +1,47 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d93233ee4284ba14780064950f8ec79e, type: 3}
+  m_Name: t_Used_data
+  m_EditorClassIdentifier: 
+  asset:
+  - id: 1
+    sname: "\u9664\u866B\u5242"
+    connectAnim: usesth
+    lateplay: 0.5
+    checktarget: 1
+    unuseTip: "\u6CA1\u6709\u866B\u5BB3\uFF01"
+    spendPhy: 0
+    useType: 1
+  - id: 2
+    sname: "\u7279\u6548\u9664\u866B\u5242"
+    connectAnim: usesth
+    lateplay: 0.5
+    checktarget: 1
+    unuseTip: "\u6CA1\u6709\u866B\u5BB3\uFF01"
+    spendPhy: 0
+    useType: 1
+  - id: 3
+    sname: "\u8611\u83C7\u8425\u517B\u5242"
+    connectAnim: usesth
+    lateplay: 0.5
+    checktarget: 0
+    unuseTip: 
+    spendPhy: 0
+    useType: 0
+  - id: 4
+    sname: "\u5E72\u71E5\u7C89"
+    connectAnim: usesth
+    lateplay: 0.5
+    checktarget: 0
+    unuseTip: 
+    spendPhy: 0
+    useType: 0

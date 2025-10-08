@@ -1,0 +1,379 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a708745424b88a441bdf2d8811b7e01c, type: 3}
+  m_Name: t_Magic_data
+  m_EditorClassIdentifier: 
+  asset:
+  - id: 11
+    sname: "\u706B\u7403\u672F"
+    remark: 
+    hit: 0
+    looptime: 2
+    loopparName: yinchang
+    usingtime: 0
+    magicLength: 6
+    magictype: 1
+    bulletid: 4
+    fanxiang: 11
+    spendMana: 5
+    learnHard: 0
+  - id: 12
+    sname: "\u51B0\u523A\u672F"
+    remark: 
+    hit: 0
+    looptime: 2
+    loopparName: yinchang
+    usingtime: 0
+    magicLength: 8
+    magictype: 2
+    bulletid: 2
+    fanxiang: 12
+    spendMana: 5
+    learnHard: 2
+  - id: 13
+    sname: "\u96F7\u7BAD"
+    remark: 
+    hit: 0
+    looptime: 1.5
+    loopparName: yinchang
+    usingtime: 0
+    magicLength: 5
+    magictype: 1
+    bulletid: 3
+    fanxiang: 13
+    spendMana: 5
+    learnHard: 2
+  - id: 14
+    sname: "\u706B\u7130\u4E4B\u73AF"
+    remark: 
+    hit: 0
+    looptime: 2
+    loopparName: yinchang
+    usingtime: 0
+    magicLength: 6
+    magictype: 1
+    bulletid: 9
+    fanxiang: 14
+    spendMana: 5
+    learnHard: 0
+  - id: 15
+    sname: "\u96F7\u9E1F\u672F"
+    remark: 
+    hit: 0
+    looptime: 2
+    loopparName: yinchang
+    usingtime: 0
+    magicLength: 8
+    magictype: 1
+    bulletid: 8
+    fanxiang: 15
+    spendMana: 5
+    learnHard: 0
+  - id: 16
+    sname: "\u51B0\u7BAD\u9B54\u672F"
+    remark: 
+    hit: 0
+    looptime: 2
+    loopparName: yinchang
+    usingtime: 0
+    magicLength: 8
+    magictype: 1
+    bulletid: 10
+    fanxiang: 16
+    spendMana: 5
+    learnHard: 0
+  - id: 17
+    sname: "\u7EA2\u5973\u5DEB\u7684\u706B\u9B54\u672F"
+    remark: 
+    hit: 0
+    looptime: 2
+    loopparName: yinchang
+    usingtime: 0
+    magicLength: 6
+    magictype: 1
+    bulletid: 3
+    fanxiang: 17
+    spendMana: 5
+    learnHard: 0
+  - id: 18
+    sname: "\u843D\u96F7\u672F"
+    remark: 
+    hit: 0
+    looptime: 2
+    loopparName: yinchang
+    usingtime: 0
+    magicLength: 6
+    magictype: 1
+    bulletid: 3
+    fanxiang: 18
+    spendMana: 5
+    learnHard: 0
+  - id: 19
+    sname: "\u51B0\u4E4B\u5410\u606F"
+    remark: 
+    hit: 0
+    looptime: 2
+    loopparName: yinchang
+    usingtime: 0
+    magicLength: 6
+    magictype: 1
+    bulletid: 3
+    fanxiang: 19
+    spendMana: 5
+    learnHard: 0
+  - id: 20
+    sname: "\u9752\u86D9\u8BC5\u5492"
+    remark: 
+    hit: 0
+    looptime: 2
+    loopparName: yinchang
+    usingtime: 0
+    magicLength: 6
+    magictype: 1
+    bulletid: 3
+    fanxiang: 0
+    spendMana: 0
+    learnHard: 0
+  - id: 21
+    sname: "\u8001\u9F20\u8BC5\u5492"
+    remark: 
+    hit: 0
+    looptime: 2
+    loopparName: yinchang
+    usingtime: 0
+    magicLength: 6
+    magictype: 1
+    bulletid: 3
+    fanxiang: 0
+    spendMana: 0
+    learnHard: 0
+  - id: 22
+    sname: "\u7206\u88C2\u9B54\u672F"
+    remark: 
+    hit: 0
+    looptime: 2
+    loopparName: yinchang
+    usingtime: 0
+    magicLength: 6
+    magictype: 1
+    bulletid: 3
+    fanxiang: 0
+    spendMana: 0
+    learnHard: 0
+  - id: 23
+    sname: "\u53D8\u7F8A\u672F"
+    remark: 
+    hit: 0
+    looptime: 2
+    loopparName: yinchang
+    usingtime: 0
+    magicLength: 6
+    magictype: 1
+    bulletid: 3
+    fanxiang: 0
+    spendMana: 0
+    learnHard: 0
+  - id: 24
+    sname: "\u85E4\u8513\u675F\u7F1A"
+    remark: 
+    hit: 0
+    looptime: 2
+    loopparName: yinchang
+    usingtime: 0
+    magicLength: 6
+    magictype: 1
+    bulletid: 3
+    fanxiang: 0
+    spendMana: 0
+    learnHard: 0
+  - id: 25
+    sname: "\u67AF\u840E\u672F"
+    remark: 
+    hit: 0
+    looptime: 0
+    loopparName: 
+    usingtime: 0
+    magicLength: 0
+    magictype: 0
+    bulletid: 0
+    fanxiang: 0
+    spendMana: 0
+    learnHard: 0
+  - id: 26
+    sname: "\u82B1\u73AF\u672F"
+    remark: 
+    hit: 0
+    looptime: 0
+    loopparName: 
+    usingtime: 0
+    magicLength: 0
+    magictype: 0
+    bulletid: 0
+    fanxiang: 0
+    spendMana: 0
+    learnHard: 0
+  - id: 27
+    sname: "\u7518\u96E8\u672F"
+    remark: 
+    hit: 0
+    looptime: 0
+    loopparName: 
+    usingtime: 0
+    magicLength: 0
+    magictype: 0
+    bulletid: 0
+    fanxiang: 0
+    spendMana: 0
+    learnHard: 0
+  - id: 28
+    sname: "\u5973\u5DEB\u7684\u6597\u7BF7\u9B54\u6CD5"
+    remark: 
+    hit: 0
+    looptime: 0
+    loopparName: 
+    usingtime: 0
+    magicLength: 0
+    magictype: 0
+    bulletid: 0
+    fanxiang: 0
+    spendMana: 0
+    learnHard: 0
+  - id: 29
+    sname: "\u6CC9\u773C\u9B54\u672F"
+    remark: 
+    hit: 0
+    looptime: 0
+    loopparName: 
+    usingtime: 0
+    magicLength: 0
+    magictype: 0
+    bulletid: 0
+    fanxiang: 0
+    spendMana: 0
+    learnHard: 0
+  - id: 30
+    sname: "\u4E30\u6536\u5492\u8BED"
+    remark: 
+    hit: 0
+    looptime: 0
+    loopparName: 
+    usingtime: 0
+    magicLength: 0
+    magictype: 0
+    bulletid: 0
+    fanxiang: 0
+    spendMana: 0
+    learnHard: 0
+  - id: 31
+    sname: "\u7948\u96E8\u672F"
+    remark: 
+    hit: 0
+    looptime: 0
+    loopparName: 
+    usingtime: 0
+    magicLength: 0
+    magictype: 0
+    bulletid: 0
+    fanxiang: 0
+    spendMana: 0
+    learnHard: 0
+  - id: 265
+    sname: "\u8F7B\u76C8\u9B54\u672F"
+    remark: 
+    hit: 0
+    looptime: 0
+    loopparName: 
+    usingtime: 0
+    magicLength: 0
+    magictype: 0
+    bulletid: 0
+    fanxiang: 0
+    spendMana: 0
+    learnHard: 0
+  - id: 266
+    sname: "\u5360\u535C\u672F"
+    remark: "\u5360\u535C\u6751\u6C11\u548C\u81EA\u5DF1\u7684\u8FD0\u52BF\uFF08\u4F18\u5148\u6751\u6C11"
+    hit: 0
+    looptime: 0
+    loopparName: 
+    usingtime: 0
+    magicLength: 0
+    magictype: 0
+    bulletid: 0
+    fanxiang: 0
+    spendMana: 0
+    learnHard: 0
+  - id: 267
+    sname: "\u8389\u8389\u827E\u7684\u98CE\u9B54\u6CD5\u6B8B\u9875"
+    remark: 
+    hit: 0
+    looptime: 0
+    loopparName: 
+    usingtime: 0
+    magicLength: 0
+    magictype: 0
+    bulletid: 0
+    fanxiang: 0
+    spendMana: 0
+    learnHard: 0
+  - id: 268
+    sname: "\u50AC\u7720\u672F"
+    remark: 
+    hit: 0
+    looptime: 0
+    loopparName: 
+    usingtime: 0
+    magicLength: 0
+    magictype: 0
+    bulletid: 0
+    fanxiang: 0
+    spendMana: 0
+    learnHard: 0
+  - id: 269
+    sname: "\u5384\u8FD0\u672F"
+    remark: 
+    hit: 0
+    looptime: 0
+    loopparName: 
+    usingtime: 0
+    magicLength: 0
+    magictype: 0
+    bulletid: 0
+    fanxiang: 0
+    spendMana: 0
+    learnHard: 0
+  - id: 270
+    sname: "\u7B80\u6613\u6D3B\u8840\u672F"
+    remark: 
+    hit: 0
+    looptime: 0
+    loopparName: 
+    usingtime: 0
+    magicLength: 0
+    magictype: 0
+    bulletid: 0
+    fanxiang: 0
+    spendMana: 0
+    learnHard: 0
+  - id: 271
+    sname: "\u521D\u7EA7\u52D8\u63A2\u672F"
+    remark: 
+    hit: 0
+    looptime: 0
+    loopparName: 
+    usingtime: 0
+    magicLength: 0
+    magictype: 0
+    bulletid: 0
+    fanxiang: 0
+    spendMana: 0
+    learnHard: 0

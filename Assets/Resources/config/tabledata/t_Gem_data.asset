@@ -1,0 +1,719 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6904a30f71d9e7a4aafa5a3a534ae4a8, type: 3}
+  m_Name: t_Gem_data
+  m_EditorClassIdentifier: 
+  asset:
+  - id: 1
+    sname: "\u6E56\u6C34\u6676"
+    spos: 31
+    sprop: 0
+    stype: 0
+    param: 10
+    remark: "\u65BD\u6CD5\u901F\u5EA6"
+    odds: 20
+  - id: 2
+    sname: "\u7425\u73C0"
+    spos: 31
+    sprop: 1
+    stype: 0
+    param: 10
+    remark: "\u6B66\u5668\u901F\u5EA6"
+    odds: 20
+  - id: 3
+    sname: "\u5F69\u8272\u77F3\u82F1"
+    spos: 31
+    sprop: 2
+    stype: 0
+    param: 10
+    remark: "\u6301\u7EED\u65BD\u6CD5\u65F6\u95F4"
+    odds: 20
+  - id: 4
+    sname: "\u7EA2\u5B9D\u77F3"
+    spos: 31
+    sprop: 3
+    stype: 0
+    param: 5
+    remark: "\u706B\u5C5E\u6027\u589E\u5E45"
+    odds: 20
+  - id: 5
+    sname: "\u84DD\u5B9D\u77F3"
+    spos: 31
+    sprop: 4
+    stype: 0
+    param: 5
+    remark: "\u51B0\u5C5E\u6027\u589E\u5E45"
+    odds: 20
+  - id: 6
+    sname: "\u9EC4\u5B9D\u77F3"
+    spos: 31
+    sprop: 5
+    stype: 0
+    param: 5
+    remark: "\u96F7\u5C5E\u6027\u589E\u5E45"
+    odds: 20
+  - id: 7
+    sname: "\u767D\u7389"
+    spos: 31
+    sprop: 6
+    stype: 0
+    param: 6
+    remark: "\u6316\u5B9D\u51E0\u7387"
+    odds: 20
+  - id: 8
+    sname: "\u7EFF\u677E\u77F3"
+    spos: 31
+    sprop: 7
+    stype: 0
+    param: 5
+    remark: "\u63A7\u7EBF\u529B\u5EA6"
+    odds: 20
+  - id: 9
+    sname: "\u9F99\u6676"
+    spos: 31
+    sprop: 8
+    stype: 0
+    param: 5
+    remark: "\u6B66\u5668\u4F24\u5BB3\u589E\u5E45"
+    odds: 20
+  - id: 10
+    sname: "\u86CB\u767D\u77F3"
+    spos: 32
+    sprop: 20
+    stype: 1
+    param: 10
+    remark: "\u4F53\u529B"
+    odds: 20
+  - id: 11
+    sname: "\u9752\u91D1\u77F3"
+    spos: 32
+    sprop: 21
+    stype: 1
+    param: 20
+    remark: "\u9B54\u529B"
+    odds: 20
+  - id: 12
+    sname: "\u7EA2\u6C34\u6676"
+    spos: 32
+    sprop: 22
+    stype: 1
+    param: 6
+    remark: "\u706B\u4F24\u5BB3"
+    odds: 20
+  - id: 13
+    sname: "\u84DD\u6C34\u6676"
+    spos: 32
+    sprop: 23
+    stype: 1
+    param: 4
+    remark: "\u51B0\u4F24\u5BB3"
+    odds: 20
+  - id: 14
+    sname: "\u9EC4\u6C34\u6676"
+    spos: 32
+    sprop: 24
+    stype: 1
+    param: 5
+    remark: "\u96F7\u4F24\u5BB3"
+    odds: 20
+  - id: 15
+    sname: "\u94BB\u77F3"
+    spos: 32
+    sprop: 25
+    stype: 1
+    param: 3
+    remark: "\u5168\u4F24\u5BB3"
+    odds: 20
+  - id: 16
+    sname: "\u8424\u77F3"
+    spos: 32
+    sprop: 26
+    stype: 1
+    param: 10
+    remark: "\u79FB\u901F"
+    odds: 20
+  - id: 17
+    sname: "\u6D77\u84DD\u5B9D\u77F3"
+    spos: 32
+    sprop: 27
+    stype: 0
+    param: 8
+    remark: "\u9B54\u6CD5\u6D88\u8017"
+    odds: 20
+  - id: 18
+    sname: "\u84DD\u73CD\u73E0"
+    spos: 32
+    sprop: 28
+    stype: 0
+    param: 3
+    remark: "\u4E0A\u9C7C\u51E0\u7387"
+    odds: 20
+  - id: 19
+    sname: "\u5149\u8F89\u77F3"
+    spos: 32
+    sprop: 29
+    stype: 1
+    param: 0
+    remark: "\u5DE5\u5177\u6D88\u8017\u7F29\u51CF"
+    odds: 20
+  - id: 20
+    sname: "\u9752\u739B\u7459"
+    spos: 32
+    sprop: 30
+    stype: 1
+    param: 1
+    remark: "\u52D8\u63A2\u8303\u56F4"
+    odds: 20
+  - id: 21
+    sname: "\u91D1\u7FE1\u7FE0"
+    spos: 32
+    sprop: 31
+    stype: 0
+    param: 4
+    remark: "\u7A00\u6709\u6750\u6599\u7206\u7387"
+    odds: 20
+  - id: 22
+    sname: "\u6708\u4EAE\u77F3"
+    spos: 32
+    sprop: 32
+    stype: 0
+    param: 15
+    remark: "\u6062\u590D\u6548\u679C\u63D0\u5347"
+    odds: 20
+  - id: 23
+    sname: "\u6E56\u6C34\u6676L2"
+    spos: 31
+    sprop: 0
+    stype: 0
+    param: 20
+    remark: 
+    odds: 0
+  - id: 24
+    sname: "\u7425\u73C0L2"
+    spos: 31
+    sprop: 1
+    stype: 0
+    param: 15
+    remark: 
+    odds: 0
+  - id: 25
+    sname: "\u5F69\u8272\u77F3\u82F1L2"
+    spos: 31
+    sprop: 2
+    stype: 0
+    param: 20
+    remark: 
+    odds: 0
+  - id: 26
+    sname: "\u7EA2\u5B9D\u77F3L2"
+    spos: 31
+    sprop: 3
+    stype: 0
+    param: 10
+    remark: 
+    odds: 0
+  - id: 27
+    sname: "\u84DD\u5B9D\u77F3L2"
+    spos: 31
+    sprop: 4
+    stype: 0
+    param: 10
+    remark: 
+    odds: 0
+  - id: 28
+    sname: "\u9EC4\u5B9D\u77F3L2"
+    spos: 31
+    sprop: 5
+    stype: 0
+    param: 10
+    remark: 
+    odds: 0
+  - id: 29
+    sname: "\u767D\u7389L2"
+    spos: 31
+    sprop: 6
+    stype: 0
+    param: 10
+    remark: 
+    odds: 0
+  - id: 30
+    sname: "\u7EFF\u677E\u77F3L2"
+    spos: 31
+    sprop: 7
+    stype: 0
+    param: 10
+    remark: 
+    odds: 0
+  - id: 31
+    sname: "\u9F99\u6676L2"
+    spos: 31
+    sprop: 8
+    stype: 0
+    param: 10
+    remark: 
+    odds: 0
+  - id: 32
+    sname: "\u86CB\u767D\u77F3L2"
+    spos: 32
+    sprop: 20
+    stype: 1
+    param: 20
+    remark: 
+    odds: 0
+  - id: 33
+    sname: "\u9752\u91D1\u77F3L2"
+    spos: 32
+    sprop: 21
+    stype: 1
+    param: 40
+    remark: 
+    odds: 0
+  - id: 34
+    sname: "\u7EA2\u6C34\u6676L2"
+    spos: 32
+    sprop: 22
+    stype: 1
+    param: 13
+    remark: 
+    odds: 0
+  - id: 35
+    sname: "\u84DD\u6C34\u6676L2"
+    spos: 32
+    sprop: 23
+    stype: 1
+    param: 9
+    remark: 
+    odds: 0
+  - id: 36
+    sname: "\u9EC4\u6C34\u6676L2"
+    spos: 32
+    sprop: 24
+    stype: 1
+    param: 10
+    remark: 
+    odds: 0
+  - id: 37
+    sname: "\u94BB\u77F3L2"
+    spos: 32
+    sprop: 25
+    stype: 1
+    param: 7
+    remark: 
+    odds: 0
+  - id: 38
+    sname: "\u8424\u77F3L2"
+    spos: 32
+    sprop: 26
+    stype: 1
+    param: 15
+    remark: 
+    odds: 0
+  - id: 39
+    sname: "\u6D77\u84DD\u5B9D\u77F3L2"
+    spos: 32
+    sprop: 27
+    stype: 0
+    param: 14
+    remark: 
+    odds: 0
+  - id: 40
+    sname: "\u84DD\u73CD\u73E0L2"
+    spos: 32
+    sprop: 28
+    stype: 0
+    param: 5
+    remark: 
+    odds: 0
+  - id: 41
+    sname: "\u5149\u8F89\u77F3L2"
+    spos: 32
+    sprop: 29
+    stype: 1
+    param: 1
+    remark: 
+    odds: 0
+  - id: 42
+    sname: "\u9752\u739B\u7459L2"
+    spos: 32
+    sprop: 30
+    stype: 1
+    param: 2
+    remark: 
+    odds: 0
+  - id: 43
+    sname: "\u91D1\u7FE1\u7FE0L2"
+    spos: 32
+    sprop: 31
+    stype: 0
+    param: 8
+    remark: 
+    odds: 0
+  - id: 44
+    sname: "\u6708\u4EAE\u77F3L2"
+    spos: 32
+    sprop: 32
+    stype: 0
+    param: 25
+    remark: 
+    odds: 0
+  - id: 45
+    sname: "\u6E56\u6C34\u6676L3"
+    spos: 31
+    sprop: 0
+    stype: 0
+    param: 30
+    remark: 
+    odds: 0
+  - id: 46
+    sname: "\u7425\u73C0L3"
+    spos: 31
+    sprop: 1
+    stype: 0
+    param: 20
+    remark: 
+    odds: 0
+  - id: 47
+    sname: "\u5F69\u8272\u77F3\u82F1L3"
+    spos: 31
+    sprop: 2
+    stype: 0
+    param: 30
+    remark: 
+    odds: 0
+  - id: 48
+    sname: "\u7EA2\u5B9D\u77F3L3"
+    spos: 31
+    sprop: 3
+    stype: 0
+    param: 15
+    remark: 
+    odds: 0
+  - id: 49
+    sname: "\u84DD\u5B9D\u77F3L3"
+    spos: 31
+    sprop: 4
+    stype: 0
+    param: 15
+    remark: 
+    odds: 0
+  - id: 50
+    sname: "\u9EC4\u5B9D\u77F3L3"
+    spos: 31
+    sprop: 5
+    stype: 0
+    param: 15
+    remark: 
+    odds: 0
+  - id: 51
+    sname: "\u767D\u7389L3"
+    spos: 31
+    sprop: 6
+    stype: 0
+    param: 15
+    remark: 
+    odds: 0
+  - id: 52
+    sname: "\u7EFF\u677E\u77F3L3"
+    spos: 31
+    sprop: 7
+    stype: 0
+    param: 15
+    remark: 
+    odds: 0
+  - id: 53
+    sname: "\u9F99\u6676L3"
+    spos: 31
+    sprop: 8
+    stype: 0
+    param: 15
+    remark: 
+    odds: 0
+  - id: 54
+    sname: "\u86CB\u767D\u77F3L3"
+    spos: 32
+    sprop: 20
+    stype: 1
+    param: 30
+    remark: 
+    odds: 0
+  - id: 55
+    sname: "\u9752\u91D1\u77F3L3"
+    spos: 32
+    sprop: 21
+    stype: 1
+    param: 60
+    remark: 
+    odds: 0
+  - id: 56
+    sname: "\u7EA2\u6C34\u6676L3"
+    spos: 32
+    sprop: 22
+    stype: 1
+    param: 22
+    remark: 
+    odds: 0
+  - id: 57
+    sname: "\u84DD\u6C34\u6676L3"
+    spos: 32
+    sprop: 23
+    stype: 1
+    param: 16
+    remark: 
+    odds: 0
+  - id: 58
+    sname: "\u9EC4\u6C34\u6676L3"
+    spos: 32
+    sprop: 24
+    stype: 1
+    param: 18
+    remark: 
+    odds: 0
+  - id: 59
+    sname: "\u94BB\u77F3L3"
+    spos: 32
+    sprop: 25
+    stype: 1
+    param: 12
+    remark: 
+    odds: 0
+  - id: 60
+    sname: "\u8424\u77F3L3"
+    spos: 32
+    sprop: 26
+    stype: 1
+    param: 20
+    remark: 
+    odds: 0
+  - id: 61
+    sname: "\u6D77\u84DD\u5B9D\u77F3L3"
+    spos: 32
+    sprop: 27
+    stype: 0
+    param: 20
+    remark: 
+    odds: 0
+  - id: 62
+    sname: "\u84DD\u73CD\u73E0L3"
+    spos: 32
+    sprop: 28
+    stype: 0
+    param: 8
+    remark: 
+    odds: 0
+  - id: 63
+    sname: "\u5149\u8F89\u77F3L3"
+    spos: 32
+    sprop: 29
+    stype: 1
+    param: 2
+    remark: 
+    odds: 0
+  - id: 64
+    sname: "\u9752\u739B\u7459L3"
+    spos: 32
+    sprop: 30
+    stype: 1
+    param: 3
+    remark: 
+    odds: 0
+  - id: 65
+    sname: "\u91D1\u7FE1\u7FE0L3"
+    spos: 32
+    sprop: 31
+    stype: 0
+    param: 12
+    remark: 
+    odds: 0
+  - id: 66
+    sname: "\u6708\u4EAE\u77F3L3"
+    spos: 32
+    sprop: 32
+    stype: 0
+    param: 40
+    remark: 
+    odds: 0
+  - id: 67
+    sname: "\u6E56\u6C34\u6676L4"
+    spos: 31
+    sprop: 0
+    stype: 0
+    param: 40
+    remark: 
+    odds: 0
+  - id: 68
+    sname: "\u7425\u73C0L4"
+    spos: 31
+    sprop: 1
+    stype: 0
+    param: 25
+    remark: 
+    odds: 0
+  - id: 69
+    sname: "\u5F69\u8272\u77F3\u82F1L4"
+    spos: 31
+    sprop: 2
+    stype: 0
+    param: 40
+    remark: 
+    odds: 0
+  - id: 70
+    sname: "\u7EA2\u5B9D\u77F3L4"
+    spos: 31
+    sprop: 3
+    stype: 0
+    param: 25
+    remark: 
+    odds: 0
+  - id: 71
+    sname: "\u84DD\u5B9D\u77F3L4"
+    spos: 31
+    sprop: 4
+    stype: 0
+    param: 25
+    remark: 
+    odds: 0
+  - id: 72
+    sname: "\u9EC4\u5B9D\u77F3L4"
+    spos: 31
+    sprop: 5
+    stype: 0
+    param: 25
+    remark: 
+    odds: 0
+  - id: 73
+    sname: "\u767D\u7389L4"
+    spos: 31
+    sprop: 6
+    stype: 0
+    param: 21
+    remark: 
+    odds: 0
+  - id: 74
+    sname: "\u7EFF\u677E\u77F3L4"
+    spos: 31
+    sprop: 7
+    stype: 0
+    param: 20
+    remark: 
+    odds: 0
+  - id: 75
+    sname: "\u9F99\u6676L4"
+    spos: 31
+    sprop: 8
+    stype: 0
+    param: 25
+    remark: 
+    odds: 0
+  - id: 76
+    sname: "\u86CB\u767D\u77F3L4"
+    spos: 32
+    sprop: 20
+    stype: 1
+    param: 40
+    remark: 
+    odds: 0
+  - id: 77
+    sname: "\u9752\u91D1\u77F3L4"
+    spos: 32
+    sprop: 21
+    stype: 1
+    param: 80
+    remark: 
+    odds: 0
+  - id: 78
+    sname: "\u7EA2\u6C34\u6676L4"
+    spos: 32
+    sprop: 22
+    stype: 1
+    param: 35
+    remark: 
+    odds: 0
+  - id: 79
+    sname: "\u84DD\u6C34\u6676L4"
+    spos: 32
+    sprop: 23
+    stype: 1
+    param: 25
+    remark: 
+    odds: 0
+  - id: 80
+    sname: "\u9EC4\u6C34\u6676L4"
+    spos: 32
+    sprop: 24
+    stype: 1
+    param: 28
+    remark: 
+    odds: 0
+  - id: 81
+    sname: "\u94BB\u77F3L4"
+    spos: 32
+    sprop: 25
+    stype: 1
+    param: 18
+    remark: 
+    odds: 0
+  - id: 82
+    sname: "\u8424\u77F3L4"
+    spos: 32
+    sprop: 26
+    stype: 1
+    param: 25
+    remark: 
+    odds: 0
+  - id: 83
+    sname: "\u6D77\u84DD\u5B9D\u77F3L4"
+    spos: 32
+    sprop: 27
+    stype: 0
+    param: 30
+    remark: 
+    odds: 0
+  - id: 84
+    sname: "\u84DD\u73CD\u73E0L4"
+    spos: 32
+    sprop: 28
+    stype: 0
+    param: 12
+    remark: 
+    odds: 0
+  - id: 85
+    sname: "\u5149\u8F89\u77F3L4"
+    spos: 32
+    sprop: 29
+    stype: 1
+    param: 2
+    remark: 
+    odds: 0
+  - id: 86
+    sname: "\u9752\u739B\u7459L4"
+    spos: 32
+    sprop: 30
+    stype: 1
+    param: 4
+    remark: 
+    odds: 0
+  - id: 87
+    sname: "\u91D1\u7FE1\u7FE0L4"
+    spos: 32
+    sprop: 31
+    stype: 0
+    param: 18
+    remark: 
+    odds: 0
+  - id: 88
+    sname: "\u6708\u4EAE\u77F3L4"
+    spos: 32
+    sprop: 32
+    stype: 0
+    param: 60
+    remark: 
+    odds: 0

@@ -1,0 +1,9 @@
+id,sname,commonItems,seasonCheck,seasonItems,specialType,opentime,closetime,specialItem,islimitopen,specialCount
+int,string,string,bool,string,int,float,float,string,bool,string
+id,name,日常商品,是否有季节物品,四季售卖物品井区分,道具刷新类型限购,开门时间,关门时间,特殊道具,开启限购,限购数量单次开业
+1,农场商店,32|33,,37#38#39#40,,6,8,,,
+2,果园商店,32|33,,37#38#39#40,,6,18,,,
+3,酒馆,32|33,,37#38#39#40,,7,18,,,
+4,面包房,32|33,,37#38#39#40,,7,18,,,
+5,铁匠铺,32|33,,37#38#39#40,,6,18,,,
+6,剧情商队1,33|34,,,,,,,,

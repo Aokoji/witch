@@ -1,0 +1,141 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: aa20e2db76605264184e522c11f42391, type: 3}
+  m_Name: t_QuestMain_data
+  m_EditorClassIdentifier: 
+  asset:
+  - id: 1
+    tableID: 12
+    remark: "\u89C1\u6751\u957F"
+  - id: 2
+    tableID: 13
+    remark: "\u548C\u59B9\u59B9\u4EA4\u8C08"
+  - id: 3
+    tableID: 14
+    remark: "\u5236\u4F5C\u89E3\u6BD2\u836F"
+  - id: 4
+    tableID: 15
+    remark: "\u51FB\u8D25\u602A\u7269"
+  - id: 5
+    tableID: 16
+    remark: "\u548C\u6751\u957F\u590D\u547D"
+  - id: 6
+    tableID: 17
+    remark: "\u58F0\u671B100"
+  - id: 7
+    tableID: 18
+    remark: "\u7A81\u53D1\u4E8B\u4EF6"
+  - id: 8
+    tableID: 19
+    remark: "\u5BFB\u627E\u6258\u5BBE"
+  - id: 9
+    tableID: 20
+    remark: "\u56DE\u590D\u6751\u957F"
+  - id: 10
+    tableID: 21
+    remark: "\u8BE2\u95EE\u6751\u6C11"
+  - id: 11
+    tableID: 22
+    remark: "\u4EA4\u4ED8\u6751\u957F"
+  - id: 12
+    tableID: 23
+    remark: "\u6885\u8299\u7684\u56F0\u6270"
+  - id: 13
+    tableID: 24
+    remark: "\u548C\u5B69\u5B50\u4EEC\u4E86\u89E3\u8BE6\u60C5"
+  - id: 14
+    tableID: 25
+    remark: "\u5BFB\u627E\u7F57\u5170\u4E86\u89E3\u60C5\u51B5"
+  - id: 15
+    tableID: 29
+    remark: "\u56DE\u590D\u6885\u8299"
+  - id: 16
+    tableID: 31
+    remark: "\u9886\u53D6\u98DF\u7269"
+  - id: 17
+    tableID: 30
+    remark: "\u7F57\u5170\u7684\u5F02\u5E38"
+  - id: 18
+    tableID: 32
+    remark: "\u56DE\u53BB\u4F11\u606F"
+  - id: 19
+    tableID: 33
+    remark: "\u5411\u6885\u8299\u8BE2\u95EE"
+  - id: 20
+    tableID: 26
+    remark: "\u8D28\u95EE\u5546\u4EBA"
+  - id: 21
+    tableID: 27
+    remark: "\u5C1D\u8BD5\u5236\u4F5C\u89E3\u836F"
+  - id: 22
+    tableID: 34
+    remark: "\u4FEE\u7F2E\u96D5\u50CF"
+  - id: 23
+    tableID: 35
+    remark: "\u6E05\u7406\u8346\u68D8"
+  - id: 24
+    tableID: 36
+    remark: "\u9886\u53D6\u5FBD\u7AE0"
+  - id: 25
+    tableID: 37
+    remark: "\u8BE2\u95EE\u53D1\u751F\u4EC0\u4E48\u4E8B\u4E86"
+  - id: 26
+    tableID: 38
+    remark: "\u5BFB\u627E\u73A9\u5076"
+  - id: 27
+    tableID: 39
+    remark: "\u6C47\u62A5\u635F\u5931"
+  - id: 28
+    tableID: 40
+    remark: "\u4FEE\u590D\u73A9\u5076"
+  - id: 29
+    tableID: 41
+    remark: "\u4EA4\u7ED9\u8482\u5C14\u8FBE"
+  - id: 30
+    tableID: 42
+    remark: "\u89C1\u94C1\u5320"
+  - id: 31
+    tableID: 43
+    remark: "\u6536\u96C6\u6750\u6599\u4EA4\u4ED8"
+  - id: 32
+    tableID: 44
+    remark: "\u89C1\u6751\u957F"
+  - id: 33
+    tableID: 45
+    remark: "\u9A71\u8D76\u91CE\u517D"
+  - id: 34
+    tableID: 46
+    remark: "\u6536\u96C6\u5EFA\u7B51\u6750\u6599"
+  - id: 35
+    tableID: 47
+    remark: "\u89C1\u730E\u4EBA"
+  - id: 36
+    tableID: 48
+    remark: "\u4EA4\u4ED8\u6062\u590D\u836F\u5242"
+  - id: 37
+    tableID: 49
+    remark: "\u53BB\u6751\u5B50\u770B\u60C5\u51B5"
+  - id: 38
+    tableID: 50
+    remark: "\u548C\u730E\u4EBA\u4EA4\u8C08"
+  - id: 39
+    tableID: 51
+    remark: "\u56DE\u53BB\u4F11\u606F"
+  - id: 40
+    tableID: 52
+    remark: "\u5411\u6751\u957F\u8BE2\u95EE\u60C5\u51B5"
+  - id: 41
+    tableID: 53
+    remark: "\u548C\u6751\u6C11\u4EA4\u8C08\u9001\u836F"
+  - id: 42
+    tableID: 54
+    remark: "\u56DE\u590D\u730E\u4EBA"

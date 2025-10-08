@@ -1,0 +1,5 @@
+id,sname,hit,atkType,rare,actanim,stickLength,stickSpeed,stickPower
+int,string,int,int,int,string,int,int,int
+id,name,基础伤害,攻击类型（21平砍22突刺,品级0123,人物动画,长度（攻击范围1-3,攻击速度1-5慢到快,击退效果1-5弱到强
+1,长棍,1,21,0,chudi,3,3,2
+2,草叉,3,22,0,chudi,2,2,1

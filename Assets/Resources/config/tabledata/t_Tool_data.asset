@@ -1,0 +1,50 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 93a1c63845412414b88320b0c235ac83, type: 3}
+  m_Name: t_Tool_data
+  m_EditorClassIdentifier: 
+  asset:
+  - id: 1
+    sname: "\u94F2\u5B50"
+    connectAnim: shovel
+    lateplay: 0.5
+    checktarget: 2
+    unuseTip: "\u8981\u5BF9\u571F\u5730\u4F7F\u7528\uFF01"
+    spendPhy: 1
+  - id: 2
+    sname: "\u6C34\u58F6"
+    connectAnim: water
+    lateplay: 0.5
+    checktarget: 1
+    unuseTip: "\u8981\u5BF9\u8015\u5730\u4F7F\u7528\uFF01"
+    spendPhy: 1
+  - id: 3
+    sname: "\u571F\u5730\u79CD\u5B50"
+    connectAnim: usesth
+    lateplay: 0.5
+    checktarget: 1
+    unuseTip: "\u8981\u5BF9\u8015\u5730\u4F7F\u7528\uFF01"
+    spendPhy: 1
+  - id: 4
+    sname: "\u9C7C\u7AFF"
+    connectAnim: chudi
+    lateplay: 2
+    checktarget: 3
+    unuseTip: "\u79BB\u6CB3\u8FB9\u592A\u8FDC\u4E86\uFF01"
+    spendPhy: 1
+  - id: 5
+    sname: "\u8611\u83C7\u79CD\u5B50"
+    connectAnim: usesth
+    lateplay: 0.5
+    checktarget: 0
+    unuseTip: 
+    spendPhy: 0

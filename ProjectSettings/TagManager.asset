@@ -1,0 +1,69 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!78 &1
+TagManager:
+  serializedVersion: 2
+  tags:
+  - enemy
+  - wall
+  - tian
+  - plant
+  - ground
+  layers:
+  - Default
+  - TransparentFX
+  - Ignore Raycast
+  - 
+  - Water
+  - UI
+  - actor
+  - npc
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  m_SortingLayers:
+  - name: Default
+    uniqueID: 0
+    locked: 0
+  - name: plant
+    uniqueID: 3852691293
+    locked: 0
+  - name: shadow
+    uniqueID: 198816029
+    locked: 0
+  - name: player
+    uniqueID: 3446570041
+    locked: 0
+  - name: zhezhao
+    uniqueID: 3222249531
+    locked: 0
+  - name: particle
+    uniqueID: 2046503005
+    locked: 0
+  - name: playui
+    uniqueID: 330211999
+    locked: 0
+  - name: higher
+    uniqueID: 1303019205
+    locked: 0
